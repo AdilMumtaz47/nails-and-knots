@@ -111,3 +111,42 @@ Closest misses (re-screen later): diy vase ideas from bottles (6→7), diy vase 
 - diy storage ideas for small spaces; diy storage ideas organizing; diy storage ideas cheap; diy storage ideas for small bedrooms; diy storage ideas for dorm rooms; diy storage ideas cardboard; diy storage ideas for clothes; diy storage ideas on a budget; diy storage ideas for small bathrooms
 - diy lamp ideas creative; diy lamp ideas aesthetic; diy lamp ideas homemade; diy lamp ideas easy; diy lamp ideas wood; diy lamp ideas for diwali; diy lamp ideas with fairy lights; diy lamp ideas paper; diy lamp ideas homemade cardboard
 - diy mirror decor ideas aesthetic; diy mirror decor ideas with clay; diy mirror decor ideas paper; diy mirror decor ideas clay; diy full length mirror decor ideas; diy mirror frame decor ideas; diy modern mirror wall decor ideas; mirror wall decor diy bedroom ideas aesthetic; diy rear view mirror decor ideas
+
+## Screen #3 — Dec 10, 2026 (device browser, Nails and Knots @nailsknots)
+
+20 phrases. Tally: **3 STRONG, 4 WINNABLE, 13 REJECT.**
+
+| # | Phrase | Autocomplete exact? | Listicles /12 | Verdict |
+|---|--------|---------------------|---------------|---------|
+| 1 | diy home decor ideas with newspaper | No | 9 | REJECT |
+| 2 | diy home decor ideas from cardboard | No | 6 (re-check 6) | WINNABLE |
+| 3 | scrap wood projects christmas | No | 9 | REJECT |
+| 4 | diy wall decor ideas for bedroom | No | 10 | REJECT |
+| 5 | diy wall decor ideas easy | YES (saturated) | 7 (re-check 7) | REJECT (saturated) |
+| 6 | homemade christmas ornaments diy rustic | No | 3 | **STRONG** |
+| 7 | homemade christmas ornaments diy clay | No | 7, then 6 on re-check | WINNABLE |
+| 8 | diy christmas gifts handmade easy | No | 7, then 6 on re-check | WINNABLE |
+| 9 | thrift flip ideas no sew | No | 7 (re-check 7) | REJECT |
+| 10 | thrift flip ideas clothes | No | 9 | REJECT |
+| 11 | diy candle holder ideas using recycled materials | YES (saturated) | 3 | REJECT (saturated) |
+| 12 | diy book shelf decor ideas | No | 10 | REJECT |
+| 13 | easy diy crafts for adults simple | No | 9 | REJECT |
+| 14 | diy plant stand ideas on a budget | No | 8 | REJECT |
+| 15 | diy storage ideas for small spaces | No | 8 | REJECT |
+| 16 | diy lamp ideas easy | No | 2 | **STRONG** |
+| 17 | diy vase ideas from bottles | No | 0 | **STRONG** |
+| 18 | diy vase ideas clay | No | 4 | WINNABLE |
+| 19 | homemade christmas ornaments diy kids | No | 8 | REJECT |
+| 20 | scrap wood projects to sell | No | 9 | REJECT |
+
+### Passers
+- **STRONG: homemade christmas ornaments diy rustic (3/12)** — the Christmas article, making angle, distinct from Cozy Nest display. Write next.
+- **STRONG: diy lamp ideas easy (2/12)** — new evergreen cluster. Write after the Christmas article.
+- **STRONG: diy vase ideas from bottles (0/12)** — same cluster as the live DIY Vase Ideas article, one article per cluster, so NOT a separate article. Bottle vase ideas belong inside the vase article as angles, not a new post.
+- **WINNABLE: diy home decor ideas from cardboard (6/12)** — overlaps the launch article DIY Wall Decor Ideas with Cardboard (4/12), which is more specific and scored better. Reserve, do not write both.
+- **WINNABLE: diy christmas gifts handmade easy (6 on re-check)** — Christmas gift making cluster, distinct from ornaments. Reserve per the STRONG only rule.
+- **WINNABLE variants, not separate articles:** homemade christmas ornaments diy clay (variant of #6), diy vase ideas clay (variant of #17).
+
+### Next articles from screen #3
+1. Homemade Christmas Ornaments DIY Rustic — STRONG, Christmas, write next.
+2. DIY Lamp Ideas Easy — STRONG, evergreen, write after.
