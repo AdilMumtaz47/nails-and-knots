@@ -51,7 +51,7 @@ DESIGN_TOKENS = {
 # not just the newest one. Christmas first while it is December; rotate
 # later. build_home falls back to articles[0] if no article matches, so a
 # typo here never breaks the homepage.
-FEATURED_SLUG = "diy-christmas-garland-ideas"
+FEATURED_SLUG = "homemade-christmas-ornaments-diy-rustic"
 LOGO_URL = "/images/logo.jpg"  # Logo designed Dec 10, 2026: twine wreath with hammer and nail, Cozy Nest style
 # TODO: Pinterest domain verification code — Adil to supply the meta tag
 # from the Nails and Knots Pinterest account (website claim). Paste the
