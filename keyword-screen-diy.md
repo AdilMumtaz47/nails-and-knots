@@ -1,0 +1,113 @@
+# DIY Blog — Pinterest Keyword Screens
+
+Screen method (same as Cozy Nest): Pinterest search/autocomplete is THE keyword source, never Google. Exact phrase verbatim in settled autocomplete = REJECT (saturated). Listicle count in top 12 results, pin HEADINGS only: 0–3 = STRONG, 4–6 = WINNABLE, 7+ = REJECT. One article per topic cluster.
+
+## Screen #1 — Dec 4, 2026 (device browser, cozynestbysayed)
+
+20 phrases. Tally: **1 STRONG, 1 WINNABLE, 18 REJECT.** 4 saturated by autocomplete.
+
+| # | Phrase | Autocomplete exact? | Listicles /12 | Verdict |
+|---|--------|---------------------|---------------|---------|
+| 1 | diy christmas crafts | No | 9 | REJECT |
+| 2 | diy home decor ideas | No | 11 | REJECT |
+| 3 | scrap wood projects | No | 10 | REJECT |
+| 4 | diy wall decor ideas | No | 9 | REJECT |
+| 5 | homemade christmas ornaments diy | No | 6 first, 8 re-check | REJECT (borderline) |
+| 6 | diy paper crafts | YES (saturated) | 9 | REJECT (saturated) |
+| 7 | diy christmas gifts handmade | YES (saturated) | 11 | REJECT (saturated) |
+| 8 | thrift flip ideas | No | 6 first, 7 re-check | REJECT (borderline) |
+| 9 | diy candle holder ideas | YES (saturated) | 6 | REJECT (saturated) |
+| 10 | diy shelf decor ideas | YES (saturated) | 9 | REJECT (saturated) |
+| 11 | easy diy crafts for adults | No | 9 | REJECT |
+| 12 | diy vase ideas | No | 3 | **STRONG** |
+| 13 | diy christmas garland ideas | No | 6 (re-check confirmed 6) | **WINNABLE** (borderline, confirmed) |
+| 14 | diy photo frame ideas | No | 8 | REJECT |
+| 15 | diy plant stand ideas | No | 7 | REJECT |
+| 16 | diy coasters ideas | No | 7 (re-check confirmed 7) | REJECT (borderline) |
+| 17 | diy wedding decor ideas | No | 8 | REJECT |
+| 18 | diy storage ideas | No | 8 | REJECT |
+| 19 | diy lamp ideas | No | 8 | REJECT |
+| 20 | diy mirror decor ideas | No | 8 | REJECT |
+
+### Passers
+- **STRONG: diy vase ideas (3/12)** — clean, no Cozy Nest overlap.
+- **WINNABLE: diy christmas garland ideas (6/12, confirmed)** — Cozy Nest already covers garland DISPLAY ideas (doorway-garland, garland-on-mantle), so the DIY article must be about MAKING garland (hands-on projects), not display ideas, or the two sites compete.
+
+### Borderline notes
+- homemade christmas ornaments diy: 6/12 first, 8/12 on re-check — Pinterest reorders between loads; closest miss, re-screen later.
+- thrift flip ideas: 6/12 first, 7/12 re-check — marginal reject.
+- diy coasters ideas: 7/12 both counts; count hinges on one pin whose number is in its title, not a heading.
+- diy candle holder ideas counted 6/12 but REJECT on saturation regardless.
+
+## Screen #2 — Dec 4, 2026 (device browser, cozynestbysayed)
+
+20 phrases (long-tail variants from screen #1 discovery). Tally: **1 STRONG, 8 WINNABLE, 11 REJECT.** Only 1 saturated by settled autocomplete.
+
+| # | Phrase | Autocomplete exact? | Listicles /12 | Verdict |
+|---|--------|---------------------|---------------|---------|
+| 1 | diy vase ideas from bottles | No (settled empty on re-check — glitch) | 6 first, 7 re-check | REJECT (borderline 6→7) |
+| 2 | diy vase ideas recycling | No | 4 | **WINNABLE** |
+| 3 | diy vase ideas painting | No | 5 | **WINNABLE** |
+| 4 | diy vase ideas clay | No | 6 first, 7 re-check | REJECT (borderline 6→7) |
+| 5 | diy vase ideas aesthetic | No | 6 (confirmed) | **WINNABLE** (borderline) |
+| 6 | homemade christmas ornaments diy easy | No | 7 (confirmed) | REJECT |
+| 7 | homemade christmas ornaments diy kids | No | 6 first, 7 re-check | REJECT (borderline 6→7) |
+| 8 | thrift flip ideas easy | No | 5 | **WINNABLE** |
+| 9 | thrift flip ideas home | No | 5 | **WINNABLE** |
+| 10 | scrap wood projects to sell | No | 6 first, 7 re-check | REJECT (borderline 6→7) |
+| 11 | scrap wood projects easy | No | 9 | REJECT |
+| 12 | diy wall decor ideas for living room | YES (saturated) | 9 | REJECT (saturated) |
+| 13 | diy wall decor ideas with cardboard | No | 4 | **WINNABLE** |
+| 14 | diy christmas crafts to sell | No | 10 | REJECT |
+| 15 | diy christmas crafts for adults | No | 9 | REJECT |
+| 16 | diy plant stand ideas indoor | No | 9 | REJECT |
+| 17 | diy plant stand ideas for small spaces | No | 7 (confirmed) | REJECT |
+| 18 | easy diy coasters ideas | No | 5 | **WINNABLE** |
+| 19 | diy ceramic coasters ideas | No | 5 | **WINNABLE** |
+| 20 | diy mason jar candle holder ideas | Settled empty twice — glitch, not saturated | 2 | **STRONG** |
+
+### Passers, screens #1 + #2 combined — DUPLICATE FILTER (one article per topic cluster)
+Genuine new articles (6):
+1. **DIY Vase Ideas — STRONG** (screen #1, 3/12). Cluster head; variants below are angles inside it, not separate articles.
+2. **DIY Mason Jar Candle Holder Ideas — STRONG** (screen #2, 2/12).
+3. **DIY Christmas Garland Ideas — WINNABLE** (screen #1, 6/12) — making angle only (Cozy Nest covers garland display).
+4. **Thrift Flip Ideas Easy — WINNABLE** (screen #2, 5/12). Head phrase "thrift flip ideas" failed (7), so the article leads with the easy variant.
+5. **Easy DIY Coasters Ideas — WINNABLE** (screen #2, 5/12). Coasters cluster head.
+6. **DIY Wall Decor Ideas with Cardboard — WINNABLE** (screen #2, 4/12). Head phrase "diy wall decor ideas" failed (9); article leads with the cardboard variant.
+
+Reserves (same cluster as a passer, not separate articles): diy vase ideas recycling, diy vase ideas painting, diy vase ideas aesthetic, thrift flip ideas home, diy ceramic coasters ideas.
+
+Closest misses (re-screen later): diy vase ideas from bottles (6→7), diy vase ideas clay (6→7), homemade christmas ornaments diy kids (6→7), scrap wood projects to sell (6→7).
+
+### Screen #3 discovery candidates (from settled autocomplete during screen #2)
+- diy vase ideas recycling bottle crafts; diy vase ideas recycling cardboard; diy vase ideas recycling tin cans; diy vase ideas recycling plastic bottle; vase painting ideas diy; mud vase painting ideas diy; diy pottery painting ideas simple vase; ceramic vase painting ideas diy; small vase painting ideas diy; glass vase painting ideas diy projects; diy flower vase painting ideas; clay vase painting ideas diy; air clay ideas diy vase; diy clear vase ideas; diy clay flower vase ideas; air dry clay diy ideas vase; diy vase ideas with clay; diy clear glass vase ideas; diy aesthetic flower vase ideas; aesthetic vase diy ideas
+- homemade christmas ornaments 2026; homemade christmas ornament ideas; homemade christmas ornaments diy; homemade christmas ornaments as gifts; homemade christmas ornaments for adults; homemade christmas ornaments easy; homemade christmas ornaments for gifts; homemade christmas ornament gifts; homemade christmas ornaments felt; homemade christmas ornaments kids; diy christmas tree decorations homemade ornaments kids; christmas ornaments homemade kids easy diy projects; christmas ornaments homemade diy kids; homemade christmas ornaments diy for kids; christmas ornaments homemade diy kids paper
+- easy thrift flip ideas no sew; easy thrift flip ideas; easy thrift flip ideas home decor
+- scrap wood projects to sell ideas; scrap wood projects to sell free; diy scrap wood projects that sell; easy scrap wood projects to sell; scrap wood christmas projects to sell; scrap wood projects that sell fast; small scrap wood projects to sell; small scrap wood projects diy easy crafts; easy diy projects with scrap wood; small scrap wood projects diy home decor easy; scrap wood projects diy easy kids; diy scrap wood christmas projects easy; easy scrap wood christmas projects
+- diy wall decor ideas for over tv in living room; diy wall mirror ideas living room decor; wall frames ideas living room home decor diy; wall decor ideas diy living room; canvas painting ideas for living room wall decor easy diy art/craft; diy wall decor ideas for cottagecore living rooms; living room wall decor ideas above couch diy; home wall decor ideas diy living rooms; wall clock decor living room ideas diy; diy living room decor on a budget wall pictures art ideas; diy wall decor cardboard ideas; diy wall decor ideas using cardboard; diy wall decor ideas from cardboard; cardboard diy wall decor aesthetic ideas; diy wall decor ideas cardboard crafts
+- diy christmas crafts to sell 2026; diy christmas crafts to sell make money; diy christmas crafts to sell 2025; diy christmas crafts to sell for kids; diy christmas crafts to sell easy; diy christmas crafts to sell kids; diy christmas crafts to sell wood; diy christmas crafts to sell cricut; easy wooden christmas crafts to sell diy; diy christmas crafts for adults easy; diy christmas crafts for adults friends; diy christmas crafts for adults to sell; diy christmas crafts for adults party; christmas crafts for adults diy; easy christmas crafts for adults simple diy gifts ideas; christmas crafts diy projects for adults; christmas party crafts for adults easy diy; diy group crafts for adults christmas
+- indoor plant stand ideas diy living room; indoor plant stand diy ideas; diy corner plant stand indoor ideas; indoor plant stand ideas diy window; indoor plant stand ideas diy wall; indoor plant stand ideas diy planters; indoor plant stand ideas diy simple; indoor plant stand ideas diy bedroom; indoor plant stand ideas diy wood; easy diy plant stand indoor ideas; diy plant stand outdoor small spaces garden ideas
+- tea coasters diy ideas easy; cup coasters diy ideas easy; ceramic coasters diy ideas; ceramic art ideas diy tile coasters
+- (From phrase 20's transient list only, not settled: diy mason jar candle holder ideas fall; diy mason jar candle holder ideas christmas; diy mason jar candle holder ideas wedding; mason jar candle holder ideas diy wedding.)
+
+### Screen #2 discovery candidates (from settled autocomplete during screen #1)
+- diy christmas crafts 2026; diy christmas crafts home decor; diy christmas crafts for adults; diy christmas crafts to sell; diy christmas crafts pipe cleaners
+- diy home decor ideas crafts; diy home decor ideas easy; diy home decor ideas with newspaper; diy home decor ideas from cardboard; diy home decor ideas with paper
+- scrap wood projects to sell; scrap wood projects that sell; scrap wood projects christmas; scrap wood projects easy; scrap wood projects diy easy outdoor
+- diy wall decor ideas for living room; diy wall decor ideas creative; diy wall decor ideas aesthetic; diy wall decor ideas easy; diy wall decor ideas for bedroom; diy wall decor ideas with cardboard
+- homemade christmas ornaments diy ideas; homemade christmas ornaments diy easy; homemade christmas ornaments diy kids; homemade christmas ornaments diy rustic; homemade christmas ornaments diy clay; homemade diy christmas ornaments
+- diy paper crafts decoration; diy paper crafts christmas; diy paper crafts templates; diy paper crafts room decor; diy paper crafts easy; diy paper crafts for kids
+- diy christmas gifts hand sewn; diy christmas gifts handprints; diy christmas gifts handmade easy; diy christmas gifts handmade crafts; diy christmas gifts for family handmade budget ideas
+- thrift flip ideas decor; thrift flip ideas home; thrift flip ideas clothes; thrift flip ideas no sew; thrift flip ideas easy; thrift flip ideas jeans; thrift flip ideas dress
+- diy candle holder decorating ideas; diy dollar tree farmhouse candle holder ideas; diy mason jar candle holder ideas; diy holiday candle holder ideas; diy flatware candle holder ideas; diy candle holder ideas using recycled materials; diy citronella candle holder ideas
+- diy book shelf decor ideas; diy nursery shelf decor ideas; diy knick knack shelf decor ideas; shelf decor ideas bedroom diy; halloween shelf decor ideas diy
+- easy diy crafts for adults simple; easy diy crafts for adults creative; easy diy crafts for adults homemade gifts; 30 minute crafts for adults easy diy; easy diy summer crafts for adults; beach themed crafts for adults easy diy; halloween crafts for adults diy easy
+- diy vase ideas recycling; diy vase ideas painting; diy vase ideas clay; diy vase ideas aesthetic; diy vase ideas from bottles; diy vase ideas with paper; diy vase ideas recycling bottle crafts
+- diy christmas garland ideas mantels; diy christmas garland ideas front doors; diy christmas garland ideas banisters; diy christmas garland ideas fabric; diy christmas garland ideas paper; diy christmas garland ideas dollar tree; diy christmas garland ideas fireplace; diy christmas garland ideas pine cones
+- diy photo frame ideas creative; diy photo frame ideas creative crafts; diy photo frame ideas cardboard; diy photo frame ideas aesthetic; diy photo frame ideas for boys; diy photo frame ideas for mothers day; diy photo frame ideas for boyfriend
+- diy plant stand ideas indoor; diy plant stand ideas outdoor; diy plant stand ideas on a budget; diy plant stand ideas for small spaces; diy plant stand ideas for large plants; diy plant stand ideas for bay windows; diy tiered plant stand ideas; diy hanging plant stand ideas; diy vintage plant stand ideas
+- easy diy coasters ideas; tea coasters diy ideas; diy ceramic coasters ideas; diy drink coasters ideas; diy painting coasters ideas; cork board coasters diy craft ideas; popsicle stick coasters diy craft ideas; tea coasters diy ideas with clay
+- diy wedding decor ideas at home; diy wedding decor ideas budget; diy wedding decor ideas under 50; cheap diy wedding decor ideas; diy fall wedding decor ideas; wedding decor diy ideas indian; simple wedding decor ideas diy; diy indian wedding decor ideas india
+- diy storage ideas for small spaces; diy storage ideas organizing; diy storage ideas cheap; diy storage ideas for small bedrooms; diy storage ideas for dorm rooms; diy storage ideas cardboard; diy storage ideas for clothes; diy storage ideas on a budget; diy storage ideas for small bathrooms
+- diy lamp ideas creative; diy lamp ideas aesthetic; diy lamp ideas homemade; diy lamp ideas easy; diy lamp ideas wood; diy lamp ideas for diwali; diy lamp ideas with fairy lights; diy lamp ideas paper; diy lamp ideas homemade cardboard
+- diy mirror decor ideas aesthetic; diy mirror decor ideas with clay; diy mirror decor ideas paper; diy mirror decor ideas clay; diy full length mirror decor ideas; diy mirror frame decor ideas; diy modern mirror wall decor ideas; mirror wall decor diy bedroom ideas aesthetic; diy rear view mirror decor ideas
