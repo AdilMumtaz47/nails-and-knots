@@ -15,7 +15,7 @@ POSTS_DIR = os.path.join(ROOT, "content", "posts")
 PAGES_DIR = os.path.join(ROOT, "content", "pages")
 SITE_NAME = "Nails and Knots"
 SITE_URL = "https://www.nailsandknots.com"
-SITE_DESC = "DIY project ideas — vases, candle holders, thrift flips, coasters and wall decor, one project list at a time."
+SITE_DESC = "DIY project ideas, vases, candle holders, thrift flips, coasters and wall decor, one project list at a time."
 SITE_EMAIL = "nailsknots@gmail.com"
 # ---------------------------------------------------------------------------
 # DESIGN TOKENS — LOCKED Dec 9, 2026 from the browser study of Shanty 2 Chic
@@ -195,7 +195,7 @@ def render_tip(line):
                 f'<div class="tip-guide-cols">{"".join(cols)}</div></aside>')
     # QUICK (default)
     return ('<aside class="tip-box tip-quick">'
-            f"<p><strong>💡 Quick Tip:</strong> {md_inline(content)}</p></aside>")
+            f"<p><strong>💡 Quick Tip</strong> {md_inline(content)}</p></aside>")
 
 
 def md_to_html(body, meta):
@@ -352,8 +352,8 @@ def announcement_html(articles):
     )
     m = feat["meta"]
     return (
-        f'<a href="/posts/{esc(m["slug"])}/">Trending Project: {esc(m["title"])}'
-        f" &mdash; Check it out!</a>"
+        f'<a href="/posts/{esc(m["slug"])}/">Trending Project. {esc(m["title"])}'
+        f". Check it out!</a>"
     )
 
 
@@ -411,7 +411,7 @@ def page_shell(title, meta_desc, body_html, extra_head="", nav_cats=None, og_ima
 <div class="footer-col"><h3>Follow Along</h3><a class="footer-pin" href="{esc(PINTEREST_PROFILE_URL)}" target="_blank" rel="noopener"><span class="footer-pin-badge">P</span>Pinterest</a>
 <button type="button" class="footer-search" id="search-open-footer" aria-label="Search"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg><span>Search ...</span></button></div>
 </div>
-<div class="footer-bottom">&copy; {year} {esc(SITE_NAME)} — DIY project ideas, one list at a time.</div></footer>
+<div class="footer-bottom">&copy; {year} {esc(SITE_NAME)}. DIY project ideas, one list at a time.</div></footer>
 <div class="search-overlay" id="search-overlay" hidden>
 <div class="search-panel" role="dialog" aria-modal="true" aria-label="Search Nails and Knots">
 <div class="search-bar">
@@ -419,7 +419,7 @@ def page_shell(title, meta_desc, body_html, extra_head="", nav_cats=None, og_ima
 <input id="search-input" type="search" placeholder="Search projects, materials, rooms…" aria-label="Search projects" autocomplete="off">
 <button type="button" class="search-close" id="search-close" aria-label="Close search">&times;</button>
 </div>
-<p class="search-hint" id="search-hint">Search every project — try “vase”, “mason jar” or “coasters”.</p>
+<p class="search-hint" id="search-hint">Search every project. Try “vase”, “mason jar” or “coasters”.</p>
 <div class="search-results" id="search-results"></div>
 </div>
 </div>
@@ -664,8 +664,8 @@ def build_article(a, all_articles, announce_html=""):
     )
     author_html = (
         f"<section class='author-box'><img src='{LOGO_URL}' alt='Nails and Knots logo' width='64' height='64'>"
-        f"<div><h3>About Nails and Knots</h3><p>Nails and Knots shares hands-on DIY "
-        f"projects — vases, candle holders, thrift flips, coasters and wall decor — "
+        f"<div><h3>About Nails and Knots</h3><p>Nails and Knots shares hands on DIY "
+        f"projects, vases, candle holders, thrift flips, coasters and wall decor, "
         f"so you can make it yourself at home. "
         f"Every list is made to be saved and actually made.</p></div></section>"
     )
@@ -896,7 +896,7 @@ def build_home(articles, announce_html=""):
             n = len(items)
             sections.append(
                 f"<h2 class='section-title'>{esc(cat)}</h2>"
-                f"<p class='section-sub'>{n} idea list{'s' if n != 1 else ''} — "
+                f"<p class='section-sub'>{n} idea list{'s' if n != 1 else ''}. "
                 f"<a href='/categories/{cat_slug(cat)}/'>See all {n} {esc(cat)} ideas &rarr;</a></p>"
                 f"<section class='grid'>{cards}</section>"
             )
@@ -914,10 +914,10 @@ def build_home(articles, announce_html=""):
     else:
         hero = ""
         trending_html = ""
-        grid = "<section class='grid'><p>First articles coming soon — the first list is being written now.</p></section>"
+        grid = "<section class='grid'><p>First articles coming soon. The first list is being written now.</p></section>"
     body = f"{hero}{trending_html}{grid}"
     with open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8") as f:
-        f.write(page_shell(SITE_NAME + " — DIY Project Ideas", SITE_DESC, body,
+        f.write(page_shell(SITE_NAME + ", DIY Project Ideas", SITE_DESC, body,
                            nav_cats=nav_cats, og_image=SITE_URL + LOGO_URL,
                            announce_html=announce_html))
 
@@ -935,8 +935,8 @@ def build_categories(articles, announce_html=""):
         out_dir = os.path.join(ROOT, "categories", slug)
         os.makedirs(out_dir, exist_ok=True)
         with open(os.path.join(out_dir, "index.html"), "w", encoding="utf-8") as f:
-            f.write(page_shell(f"{cat} — {SITE_NAME}",
-                               f"{cat} DIY projects from {SITE_NAME} — hands-on ideas you can make at home.",
+            f.write(page_shell(f"{cat}, {SITE_NAME}",
+                               f"{cat} DIY projects from {SITE_NAME}, hands on ideas you can make at home.",
                                body, nav_cats=nav_cats, announce_html=announce_html))
     return [cat_slug(c) for c in categories_of(articles)]
 
