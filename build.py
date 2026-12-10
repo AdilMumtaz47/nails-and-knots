@@ -52,7 +52,7 @@ DESIGN_TOKENS = {
 # later. build_home falls back to articles[0] if no article matches, so a
 # typo here never breaks the homepage.
 FEATURED_SLUG = "diy-christmas-garland-ideas"
-LOGO_URL = "/images/logo.jpg"  # TODO: logo still needs designing (build day)
+LOGO_URL = "/images/logo.jpg"  # Logo designed Dec 10, 2026: twine wreath with hammer and nail, Cozy Nest style
 # TODO: Pinterest domain verification code — Adil to supply the meta tag
 # from the Nails and Knots Pinterest account (website claim). Paste the
 # full <meta name="p:domain_verify" ...> tag here. Must stay in <head>
