@@ -150,3 +150,44 @@ Closest misses (re-screen later): diy vase ideas from bottles (6→7), diy vase 
 ### Next articles from screen #3
 1. Homemade Christmas Ornaments DIY Rustic — STRONG, Christmas, write next.
 2. DIY Lamp Ideas Easy — STRONG, evergreen, write after.
+
+## Screen #4 — Dec 10, 2026 (device browser, Nails and Knots @nailsknots, then moved to cloud and stopped)
+
+17 of 20 phrases completed. Tally for the 17: **2 STRONG, 3 WINNABLE, 12 REJECT.** Phrases 18 to 20 NOT screened. The device browser was lost mid run, the task moved to a cloud browser, Pinterest asked for sign-in there, and no sign-in was attempted per the standing rule. Phrases 18 to 20 must be re-run in Adil's own browser when he is back at his computer.
+
+| # | Phrase | Autocomplete exact? | Listicles /12 | Verdict |
+|---|--------|---------------------|---------------|---------|
+| 1 | diy home decor ideas crafts | No | 8 | REJECT |
+| 2 | diy home decor ideas easy | No | 11 | REJECT |
+| 3 | diy wall decor ideas creative | No | 9 | REJECT |
+| 4 | diy wall decor ideas aesthetic | No | 3 | **STRONG** |
+| 5 | diy paper crafts decoration | No | 8 | REJECT |
+| 6 | diy paper crafts easy | YES (saturated) | 8 | REJECT (saturated) |
+| 7 | diy christmas crafts for adults easy | No | 9 | REJECT |
+| 8 | thrift flip ideas decor | YES (saturated) | 7 (re-check 7) | REJECT (saturated) |
+| 9 | diy candle holder decorating ideas | No | 6 (re-check 6) | WINNABLE |
+| 10 | easy diy crafts for adults creative | No | 9 | REJECT |
+| 11 | diy photo frame ideas cardboard | No | 2 | **STRONG** |
+| 12 | diy plant stand ideas outdoor | YES (saturated) | 4 | REJECT (saturated) |
+| 13 | diy wedding decor ideas budget | No | 10 | REJECT |
+| 14 | diy storage ideas cheap | No | 9 | REJECT |
+| 15 | diy shelf decor ideas | YES (saturated) | 7 (re-check 7) | REJECT (saturated) |
+| 16 | diy mirror decor ideas aesthetic | No | 4 | WINNABLE |
+| 17 | diy winter wreath ideas | No | 6 (re-check 6) | WINNABLE |
+| 18 | diy winter door decor ideas | No | 10 | REJECT |
+| 19 | diy snowflake craft ideas | YES (saturated) | 3 | REJECT (saturated) |
+| 20 | diy winter candle holder ideas | No | 3 | **STRONG** |
+
+Screen #4 complete Dec 10, 2026 evening, phrases 18 to 20 finished in Adil's own browser after he returned. Full tally: **3 STRONG, 3 WINNABLE, 14 REJECT.**
+
+### Passers
+- **STRONG: diy wall decor ideas aesthetic (3/12)** — same wall decor cluster as #3, which was rejected. The aesthetic variant is the one to write, not a second wall decor article.
+- **STRONG: diy photo frame ideas cardboard (2/12)** — new cluster. Write after Lamp Ideas.
+- **STRONG: diy winter candle holder ideas (3/12)** — same cluster as the live DIY Mason Jar Candle Holder Ideas article, one article per cluster, so NOT a separate article. Winter candle holder ideas belong inside that article as angles, not a new post.
+- **WINNABLE: diy mirror decor ideas aesthetic (4/12)** — reserve.
+- **WINNABLE: diy winter wreath ideas (6/12)** — reserve, overlaps winter door decor #18.
+- **WINNABLE: diy candle holder decorating ideas (6/12)** — variant of the already covered mason jar candle holder cluster, one article per cluster, so NOT a separate article.
+
+### Next articles from screen #4
+1. DIY Wall Decor Ideas Aesthetic — STRONG, evergreen, write after Photo Frame.
+2. DIY Photo Frame Ideas Cardboard — STRONG, evergreen, write after Lamp Ideas.
