@@ -191,3 +191,49 @@ Screen #4 complete Dec 10, 2026 evening, phrases 18 to 20 finished in Adil's own
 ### Next articles from screen #4
 1. DIY Wall Decor Ideas Aesthetic — STRONG, evergreen, write after Photo Frame.
 2. DIY Photo Frame Ideas Cardboard — STRONG, evergreen, write after Lamp Ideas.
+
+## Screen #5 — Dec 11, 2026 (Adil's own browser, Nails and Knots @nailsknots active, switched from Cozy Nest first)
+
+| # | Phrase | Exact in settled autocomplete | Listicles in top 12 | Verdict |
+|---|--------|-------------------------------|---------------------|---------|
+| 1 | diy scrap wood christmas projects easy | No | 7 (re-check 7) | REJECT |
+| 2 | small scrap wood projects diy easy crafts | No | 9 | REJECT |
+| 3 | diy scrap wood projects that sell fast | No | 10 | REJECT |
+| 4 | diy storage ideas for small bedrooms | No | 10 | REJECT |
+| 5 | diy storage ideas cardboard | No | 4 | WINNABLE |
+| 6 | diy storage ideas for clothes | No | 4 | WINNABLE |
+| 7 | diy storage ideas for small bathrooms | No | 8 | REJECT |
+| 8 | diy storage ideas on a budget | No | 9 | REJECT |
+| 9 | diy mirror decor ideas with clay | No | 1 | **STRONG** |
+| 10 | diy mirror frame decor ideas | No | 5 | WINNABLE |
+| 11 | diy mirror decor ideas paper | No | 1 | **STRONG** |
+| 12 | diy tiered plant stand ideas | No | 2 | **STRONG** |
+| 13 | diy hanging plant stand ideas | No | 5 | WINNABLE |
+| 14 | diy plant stand ideas for large plants | No | 10 | REJECT |
+| 15 | diy vintage plant stand ideas | No | 8 | REJECT |
+| 16 | diy paper crafts christmas | No | 3 | **STRONG** |
+| 17 | diy paper crafts templates | No | 5 | WINNABLE |
+| 18 | diy paper crafts room decor | No | 1 | **STRONG** |
+| 19 | diy christmas crafts to sell easy | No | 12 | REJECT |
+| 20 | easy wooden christmas crafts to sell diy | No | 6 (re-check 6) | WINNABLE |
+
+Screen #5 complete Dec 11, 2026, 09:08 to 09:25 PKT. Full tally: **5 STRONG, 6 WINNABLE, 9 REJECT.** No phrase was verbatim in its own settled autocomplete list, all REJECTs were on listicle count. Note: while typing phrase 19 the suggestion list included the exact text of phrase 20, but phrase 20's own settled list was empty, so it stands as No.
+
+### Passers
+- **STRONG: diy mirror decor ideas with clay (1/12)** — new cluster. Write first.
+- **STRONG: diy mirror decor ideas paper (1/12)** — same mirror decor cluster as clay, one article per cluster, so NOT a separate article. Paper stays as the same-cluster spare.
+- **STRONG: diy tiered plant stand ideas (2/12)** — new cluster. Write second.
+- **STRONG: diy paper crafts christmas (3/12)** — new cluster. Write third.
+- **STRONG: diy paper crafts room decor (1/12)** — different cluster from paper crafts christmas (room decor angle, not Christmas). Write fourth.
+- **WINNABLE: diy storage ideas cardboard (4/12)** — reserve, new storage cluster.
+- **WINNABLE: diy storage ideas for clothes (4/12)** — reserve, same storage cluster.
+- **WINNABLE: diy mirror frame decor ideas (5/12)** — reserve, variant of the mirror cluster.
+- **WINNABLE: diy hanging plant stand ideas (5/12)** — reserve, same plant stand cluster as tiered.
+- **WINNABLE: diy paper crafts templates (5/12)** — reserve, same paper crafts cluster.
+- **WINNABLE: easy wooden christmas crafts to sell diy (6/12, re-checked)** — reserve.
+
+### Next articles from screen #5
+1. DIY Mirror Decor Ideas with Clay — STRONG, evergreen.
+2. DIY Tiered Plant Stand Ideas — STRONG, evergreen.
+3. DIY Paper Crafts Christmas — STRONG, seasonal, write while Christmas runs.
+4. DIY Paper Crafts Room Decor — STRONG, evergreen.
