@@ -237,3 +237,60 @@ Screen #5 complete Dec 11, 2026, 09:08 to 09:25 PKT. Full tally: **5 STRONG, 6 W
 2. DIY Tiered Plant Stand Ideas — STRONG, evergreen.
 3. DIY Paper Crafts Christmas — STRONG, seasonal, write while Christmas runs.
 4. DIY Paper Crafts Room Decor — STRONG, evergreen.
+
+## Screen #6 — Dec 11, 2026 (Adil's own browser, Nails and Knots @nailsknots active, switched from Cozy Nest first)
+
+Seeds file keyword-screen-6-seeds-dec11.md. Phrases 1 to 6 winter and New Year, 7 to 20 fresh evergreen clusters.
+
+| # | Phrase | Exact in settled autocomplete | Listicles in top 12 | Verdict |
+|---|--------|-------------------------------|---------------------|---------|
+| 1 | diy new year decor ideas easy | No | 10 | REJECT |
+| 2 | diy new year eve party decor ideas | No | 10 | REJECT |
+| 3 | diy new year table decor ideas | No | 6 (re-check 6) | WINNABLE |
+| 4 | diy winter home decor ideas easy | No | 5 | WINNABLE |
+| 5 | diy winter crafts for adults easy | No | 11 | REJECT |
+| 6 | diy winter centerpiece ideas easy | No | 1 | **STRONG** |
+| 7 | diy macrame wall hanging ideas | No | 3 | **STRONG** |
+| 8 | diy dried flower decor ideas | No | 7 (re-check 7) | REJECT |
+| 9 | diy terracotta pot painting ideas | No | 7 (re-check 7) | REJECT |
+| 10 | diy herb garden ideas indoor easy | No | 3 | **STRONG** |
+| 11 | diy fairy garden ideas easy | No | 6 (re-check 6) | WINNABLE |
+| 12 | diy wind chimes ideas easy | No | 5 | WINNABLE |
+| 13 | diy dreamcatcher ideas easy | No | 1 | **STRONG** |
+| 14 | diy wood sign ideas easy | No | 5 | WINNABLE |
+| 15 | diy floating shelf ideas easy | No | 1 | **STRONG** |
+| 16 | diy pegboard ideas for craft room | No | 3 | **STRONG** |
+| 17 | diy jewelry organizer ideas easy | No | 2 | **STRONG** |
+| 18 | diy tote bag painting ideas | No | 6 (re-check 6) | WINNABLE |
+| 19 | diy chunky knit blanket ideas easy | No | 1 | **STRONG** |
+| 20 | diy embroidery hoop art ideas | No | 4 | WINNABLE |
+
+Screen #6 complete Dec 11, 2026, 14:54 to 15:32 PKT. Full tally: **8 STRONG, 7 WINNABLE, 5 REJECT.** No phrase was verbatim in its own settled autocomplete list, all REJECTs were on listicle count. Method notes: listicle means any number led heading promising a list, with or without the word Ideas, confirmed mid screen. Exact judged on the settled dropdown only, transient appearance while typing counts as No, confirmed mid screen on phrase 13 where the exact phrase flashed while typing and the settled list was blank, blank retried once and stayed blank. Blank dropdowns on phrases 13, 14 and 19 were retried once and stayed blank.
+
+### Passers
+- **STRONG: diy winter centerpiece ideas easy (1/12)** — seasonal, January winter push. Write first.
+- **STRONG: diy macrame wall hanging ideas (3/12)** — evergreen, new cluster.
+- **STRONG: diy herb garden ideas indoor easy (3/12)** — evergreen, new cluster.
+- **STRONG: diy dreamcatcher ideas easy (1/12)** — evergreen, new cluster.
+- **STRONG: diy floating shelf ideas easy (1/12)** — evergreen, new cluster.
+- **STRONG: diy pegboard ideas for craft room (3/12)** — evergreen, new cluster.
+- **STRONG: diy jewelry organizer ideas easy (2/12)** — evergreen, new cluster.
+- **STRONG: diy chunky knit blanket ideas easy (1/12)** — evergreen, winter leaning, new cluster.
+- **WINNABLE: diy new year table decor ideas (6/12, re-checked)** — best New Year option, the other two New Year phrases REJECT at 10. Needed before the Dec 26 theme shift, so this one gets written despite WINNABLE.
+- **WINNABLE: diy winter home decor ideas easy (5/12)** — reserve, winter cluster.
+- **WINNABLE: diy fairy garden ideas easy (6/12, re-checked)** — reserve.
+- **WINNABLE: diy wind chimes ideas easy (5/12)** — reserve.
+- **WINNABLE: diy wood sign ideas easy (5/12)** — reserve.
+- **WINNABLE: diy tote bag painting ideas (6/12, re-checked)** — reserve.
+- **WINNABLE: diy embroidery hoop art ideas (4/12)** — reserve.
+
+### Next articles from screen #6
+1. DIY Winter Centerpiece Ideas Easy — STRONG, seasonal, January winter push.
+2. DIY New Year Table Decor Ideas — WINNABLE, written for the Dec 26 theme shift.
+3. DIY Macrame Wall Hanging Ideas — STRONG, evergreen.
+4. DIY Herb Garden Ideas Indoor Easy — STRONG, evergreen.
+5. DIY Dreamcatcher Ideas Easy — STRONG, evergreen.
+6. DIY Floating Shelf Ideas Easy — STRONG, evergreen.
+7. DIY Pegboard Ideas for Craft Room — STRONG, evergreen.
+8. DIY Jewelry Organizer Ideas Easy — STRONG, evergreen.
+9. DIY Chunky Knit Blanket Ideas Easy — STRONG, evergreen.
