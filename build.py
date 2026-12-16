@@ -63,15 +63,12 @@ PINTEREST_VERIFY = '<meta name="p:domain_verify" content="0e25182b40d9cd7f2f1340
 # nailsknots@gmail.com, name "Nails and knots"). Used in the header
 # Follow button and the footer.
 PINTEREST_PROFILE_URL = "https://www.pinterest.com/nailsknots/"
-# TODO: Formspree newsletter endpoint — Adil to create a new Formspree
-# form under nailsknots@gmail.com ("Nails and Knots Newsletter") and
-# paste its endpoint URL here. Collects ONLY an email; Adil emails the
-# list himself. Until then the signup forms post nowhere useful.
-NEWSLETTER_ENDPOINT = "TODO_FORMSPREE_NEWSLETTER_ENDPOINT"
-# TODO: Formspree contact endpoint — Adil to create a second Formspree
-# form under nailsknots@gmail.com ("Nails and Knots Contact") and paste
-# its endpoint URL here. Used by CONTACT_FORM_HTML below.
-CONTACT_ENDPOINT = "TODO_FORMSPREE_CONTACT_ENDPOINT"
+# Formspree newsletter endpoint, form under nailsknots@gmail.com
+# ("Nails and Knots Newsletter"). Collects ONLY an email.
+NEWSLETTER_ENDPOINT = "https://formspree.io/f/mrpklqja"
+# Formspree contact endpoint, form under nailsknots@gmail.com
+# ("Nails and Knots Contact"). Used by CONTACT_FORM_HTML below.
+CONTACT_ENDPOINT = "https://formspree.io/f/xbgykowz"
 
 
 def cat_slug(category):
