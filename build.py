@@ -62,7 +62,7 @@ PINTEREST_VERIFY = '<meta name="p:domain_verify" content="0e25182b40d9cd7f2f1340
 # Pinterest profile address (account created Dec 8, 2026 under
 # nailsknots@gmail.com, name "Nails and knots"). Used in the header
 # Follow button and the footer.
-PINTEREST_PROFILE_URL = "TODO_PINTEREST_PROFILE_URL"
+PINTEREST_PROFILE_URL = "https://www.pinterest.com/nailsknots/"
 # TODO: Formspree newsletter endpoint — Adil to create a new Formspree
 # form under nailsknots@gmail.com ("Nails and Knots Newsletter") and
 # paste its endpoint URL here. Collects ONLY an email; Adil emails the
