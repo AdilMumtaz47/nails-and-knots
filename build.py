@@ -977,6 +977,40 @@ def build_sitemap(articles, cat_slugs=None, page_slugs=None):
         f.write(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n")
 
 
+def build_legacy_redirects(nav_cats, announce_html=""):
+    """Old category URLs from before the Dec 2026 relaunch still get
+    Search Console impressions. Send them to the homepage with a
+    canonical and meta refresh instead of a dead 404. Also write a
+    helpful 404 page for any other old address."""
+    redirects = {"category/hair-care": "/"}
+    for slug, target in redirects.items():
+        body = (f'<div class="article-layout"><div class="article-col">'
+                f'<article class="article-card"><h1>This page has moved</h1>'
+                f'<p>Our ideas now live on the <a href="{target}">Nails and Knots homepage</a>. '
+                f'You will be taken there in a moment.</p></article></div></div>')
+        head = (f'<link rel="canonical" href="{SITE_URL}{target}">'
+                f'<meta http-equiv="refresh" content="2;url={target}">'
+                f'<meta name="robots" content="noindex">')
+        out_dir = os.path.join(ROOT, slug)
+        os.makedirs(out_dir, exist_ok=True)
+        with open(os.path.join(out_dir, "index.html"), "w", encoding="utf-8") as f:
+            f.write(page_shell("This page has moved", "This page has moved to the Nails and Knots homepage.",
+                               body, extra_head=head, nav_cats=nav_cats, announce_html=announce_html))
+        print(f"built /{slug}/ (legacy redirect)")
+    body = ('<div class="article-layout"><div class="article-col">'
+            '<article class="article-card"><h1>Page not found</h1>'
+            '<p>That page is no longer here, but plenty of ideas are. '
+            'Start on the <a href="/">homepage</a> or try our '
+            '<a href="/posts/diy-lamp-ideas-easy/">easy DIY lamp ideas</a> and '
+            '<a href="/remove-acrylic-nails-without-acetone/">acrylic nail removal guide</a>.</p>'
+            '</article></div></div>')
+    with open(os.path.join(ROOT, "404.html"), "w", encoding="utf-8") as f:
+        f.write(page_shell("Page not found", "That page is no longer here. Browse DIY ideas on Nails and Knots.",
+                           body, extra_head='<meta name="robots" content="noindex">',
+                           nav_cats=nav_cats, announce_html=announce_html))
+    print("built /404.html")
+
+
 def main():
     articles = load_articles()
     announce = announcement_html(articles)
@@ -989,6 +1023,7 @@ def main():
     pages = load_pages()
     nav_cats = [(c, cat_slug(c)) for c in categories_of(articles)]
     page_slugs = build_pages(pages, nav_cats, announce)
+    build_legacy_redirects(nav_cats, announce)
     build_sitemap(articles, cat_slugs, page_slugs)
     build_search_index(articles)
     print(f"done: {len(articles)} article(s), {len(cat_slugs)} categor(ies), {len(pages)} static page(s), homepage + sitemap written.")
