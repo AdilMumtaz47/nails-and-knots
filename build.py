@@ -51,7 +51,7 @@ DESIGN_TOKENS = {
 # not just the newest one. Christmas first while it is December; rotate
 # later. build_home falls back to articles[0] if no article matches, so a
 # typo here never breaks the homepage.
-FEATURED_SLUG = "homemade-christmas-ornaments-diy-rustic"
+FEATURED_SLUG = "diy-new-year-table-decor-ideas"
 LOGO_URL = "/images/logo.jpg"  # Logo designed Dec 10, 2026: twine wreath with hammer and nail, Cozy Nest style
 # TODO: Pinterest domain verification code — Adil to supply the meta tag
 # from the Nails and Knots Pinterest account (website claim). Paste the
@@ -294,7 +294,7 @@ def md_to_html(body, meta):
                     out.append(
                         f'<figure><a class="pin-badge" href="{fig_pin}" target="_blank" rel="noopener">P</a>'
                         f'<img src="/images/{esc(meta["slug"])}/{esc(im["file"])}" '
-                        f'alt="{esc(im["alt"])}" loading="lazy">'
+                        f'alt="{esc(im["alt"])}" width="1024" height="1536" loading="lazy" decoding="async">'
                         f"<figcaption>{esc(im['alt'])}</figcaption></figure>"
                     )
                     if item_idx == 3:
@@ -700,7 +700,7 @@ def build_article(a, all_articles, announce_html=""):
         fim = m["images"][0]
         hero_html = (
             f'<div class="article-hero"><a class="pin-badge" href="{pin_url}" target="_blank" rel="noopener">P</a>'
-            f'<img src="/images/{esc(slug)}/{esc(fim["file"])}" alt="{esc(fim["alt"])}"></div>'
+            f'<img src="/images/{esc(slug)}/thumb-720.jpg" srcset="/images/{esc(slug)}/thumb.jpg 360w, /images/{esc(slug)}/thumb-720.jpg 720w" sizes="(max-width: 639px) 100vw, 720px" alt="{esc(fim["alt"])}" fetchpriority="high"></div>'
         )
     # Sidebar: latest posts (3 stacked items, thumb above title).
     latest = [x for x in all_articles if x["meta"]["slug"] != slug][:3]
@@ -809,7 +809,7 @@ def trending_card_html(a):
         srcset_attr = f" {srcset}" if srcset else ""
         img = (f'<img src="/images/{esc(m["slug"])}/{esc(thumb)}"'
                f'{srcset_attr} '
-               f'alt="{esc(im["alt"])}" loading="lazy">')
+               f'alt="{esc(im["alt"])}" width="1024" height="1536" loading="lazy" decoding="async">')
     return (
         f'<article class="trend-card"><a href="/posts/{esc(m["slug"])}/">{img}'
         f"<h2>{esc(m['title'])}</h2></a></article>"
@@ -826,7 +826,7 @@ def card_html(a):
         srcset_attr = f" {srcset}" if srcset else ""
         img = (f'<img src="/images/{esc(m["slug"])}/{esc(thumb)}"'
                f'{srcset_attr} '
-               f'alt="{esc(im["alt"])}" loading="lazy">')
+               f'alt="{esc(im["alt"])}" width="1024" height="1536" loading="lazy" decoding="async">')
     return (
         f'<article class="card"><a href="/posts/{esc(m["slug"])}/">{img}'
         f"<h2>{esc(m['title'])}</h2><p>{esc(m.get('description', ''))}</p>"
@@ -860,8 +860,10 @@ def build_home(articles, announce_html=""):
             fim = fm["images"][0]
             # Eager load: this is the first thing on the page, so it must
             # appear immediately instead of leaving empty space while loading.
-            fimg = (f'<img src="/images/{esc(fm["slug"])}/{esc(fim["file"])}" '
-                    f'alt="{esc(fim["alt"])}" fetchpriority="high">')
+            thumb_for(fm["slug"], fim["file"])
+            fimg = (f'<img src="/images/{esc(fm["slug"])}/thumb-720.jpg" '
+                    f'srcset="/images/{esc(fm["slug"])}/thumb.jpg 360w, /images/{esc(fm["slug"])}/thumb-720.jpg 720w" '
+                    f'sizes="(max-width: 639px) 100vw, 720px" alt="{esc(fim["alt"])}" fetchpriority="high">')
             feat_pin = pin_create_url(
                 f"{SITE_URL}/posts/{fm['slug']}/",
                 f"{SITE_URL}/images/{fm['slug']}/{fim['file']}",
