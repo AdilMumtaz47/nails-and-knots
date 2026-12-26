@@ -2,6 +2,7 @@
 """Static-site builder for the Pinterest DIY blog (Nails and Knots).
 Adapted Dec 9, 2026 from the Cozy Nest builder (~/workspace/pinterest-blog/build.py)
 — same features, different site and design. See README.md in this folder."""
+import hashlib
 import html
 import json
 import os
@@ -11,6 +12,11 @@ import urllib.parse
 from datetime import date
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
+try:
+    with open(os.path.join(ROOT, "styles.css"), "rb") as _css_f:
+        CSS_VERSION = hashlib.md5(_css_f.read()).hexdigest()[:12]
+except OSError:
+    CSS_VERSION = "1"
 POSTS_DIR = os.path.join(ROOT, "content", "posts")
 PAGES_DIR = os.path.join(ROOT, "content", "pages")
 SITE_NAME = "Nails and Knots"
@@ -294,7 +300,7 @@ def md_to_html(body, meta):
                     out.append(
                         f'<figure><a class="pin-badge" href="{fig_pin}" target="_blank" rel="noopener">P</a>'
                         f'<img src="/images/{esc(meta["slug"])}/{esc(im["file"])}" '
-                        f'alt="{esc(im["alt"])}" width="1024" height="1536" loading="lazy" decoding="async">'
+                        f'alt="{esc(im["alt"])}" width="1024" height="683" loading="lazy" decoding="async">'
                         f"<figcaption>{esc(im['alt'])}</figcaption></figure>"
                     )
                     if item_idx == 3:
@@ -381,7 +387,7 @@ def page_shell(title, meta_desc, body_html, extra_head="", nav_cats=None, og_ima
 <meta property="og:description" content="{esc(meta_desc)}">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
-{og_img}<link rel="stylesheet" href="/styles.css">
+{og_img}<link rel="stylesheet" href="/styles.css?v={CSS_VERSION}">
 <link rel="icon" href="/favicon.ico">
 {extra_head}</head>
 <body>
@@ -700,7 +706,7 @@ def build_article(a, all_articles, announce_html=""):
         fim = m["images"][0]
         hero_html = (
             f'<div class="article-hero"><a class="pin-badge" href="{pin_url}" target="_blank" rel="noopener">P</a>'
-            f'<img src="/images/{esc(slug)}/thumb-720.jpg" srcset="/images/{esc(slug)}/thumb.jpg 360w, /images/{esc(slug)}/thumb-720.jpg 720w" sizes="(max-width: 639px) 100vw, 720px" alt="{esc(fim["alt"])}" fetchpriority="high"></div>'
+            f'<img src="/images/{esc(slug)}/{esc(fim["file"])}" srcset="/images/{esc(slug)}/thumb.jpg 360w, /images/{esc(slug)}/thumb-720.jpg 720w, /images/{esc(slug)}/{esc(fim["file"])} 1024w" sizes="(max-width: 639px) 100vw, 1184px" alt="{esc(fim["alt"])}" fetchpriority="high"></div>'
         )
     # Sidebar: latest posts (3 stacked items, thumb above title).
     latest = [x for x in all_articles if x["meta"]["slug"] != slug][:3]
@@ -809,7 +815,7 @@ def trending_card_html(a):
         srcset_attr = f" {srcset}" if srcset else ""
         img = (f'<img src="/images/{esc(m["slug"])}/{esc(thumb)}"'
                f'{srcset_attr} '
-               f'alt="{esc(im["alt"])}" width="1024" height="1536" loading="lazy" decoding="async">')
+               f'alt="{esc(im["alt"])}" width="1024" height="683" loading="lazy" decoding="async">')
     return (
         f'<article class="trend-card"><a href="/posts/{esc(m["slug"])}/">{img}'
         f"<h2>{esc(m['title'])}</h2></a></article>"
@@ -826,7 +832,7 @@ def card_html(a):
         srcset_attr = f" {srcset}" if srcset else ""
         img = (f'<img src="/images/{esc(m["slug"])}/{esc(thumb)}"'
                f'{srcset_attr} '
-               f'alt="{esc(im["alt"])}" width="1024" height="1536" loading="lazy" decoding="async">')
+               f'alt="{esc(im["alt"])}" width="1024" height="683" loading="lazy" decoding="async">')
     return (
         f'<article class="card"><a href="/posts/{esc(m["slug"])}/">{img}'
         f"<h2>{esc(m['title'])}</h2><p>{esc(m.get('description', ''))}</p>"
@@ -861,9 +867,9 @@ def build_home(articles, announce_html=""):
             # Eager load: this is the first thing on the page, so it must
             # appear immediately instead of leaving empty space while loading.
             thumb_for(fm["slug"], fim["file"])
-            fimg = (f'<img src="/images/{esc(fm["slug"])}/thumb-720.jpg" '
-                    f'srcset="/images/{esc(fm["slug"])}/thumb.jpg 360w, /images/{esc(fm["slug"])}/thumb-720.jpg 720w" '
-                    f'sizes="(max-width: 639px) 100vw, 720px" alt="{esc(fim["alt"])}" fetchpriority="high">')
+            fimg = (f'<img src="/images/{esc(fm["slug"])}/{esc(fim["file"])}' + '" '
+                    f'srcset="/images/{esc(fm["slug"])}/thumb.jpg 360w, /images/{esc(fm["slug"])}/thumb-720.jpg 720w, /images/{esc(fm["slug"])}/{esc(fim["file"])} 1024w" '
+                    f'sizes="(max-width: 639px) 100vw, 1184px" alt="{esc(fim["alt"])}" fetchpriority="high">')
             feat_pin = pin_create_url(
                 f"{SITE_URL}/posts/{fm['slug']}/",
                 f"{SITE_URL}/images/{fm['slug']}/{fim['file']}",
