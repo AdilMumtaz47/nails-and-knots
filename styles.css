@@ -322,3 +322,11 @@ figure img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center;b
 .article-card{border-radius:20px;box-shadow:0 12px 34px rgba(90,55,35,.08)}
 .side-item img{border-radius:14px}
 @media(max-width:640px){main{padding-left:14px;padding-right:14px}.grid,.trending-grid{gap:18px}.card img{aspect-ratio:16/11}.trend-card img{aspect-ratio:4/3}.feature-img img,.article-hero img{aspect-ratio:4/3;border-radius:18px}.feature-text{margin:-42px 12px 0;padding:20px}.feature-text h2{font-size:24px}figure img{aspect-ratio:4/3;border-radius:16px}.article-card h1{font-size:30px}.brand-name{font-size:27px}}
+
+/* One professional header Dec 26 2026, duplicate browse menu removed. */
+.site-header{position:sticky;top:0;z-index:20;background:rgba(255,250,247,.96);backdrop-filter:blur(10px);box-shadow:0 6px 24px rgba(90,55,35,.07)}
+.header-top{padding:16px 20px 10px;gap:4px}.brand-logo img{width:52px;height:52px}.brand-name{font-size:28px;color:#3a2e26}
+.main-nav{border-top:1px solid #eadfd8;border-bottom:1px solid #eadfd8;background:#fff}
+.nav-inner{max-width:1220px}.nav-links{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.nav-links::-webkit-scrollbar{display:none}.nav-links a{white-space:nowrap;padding:12px 13px;border-radius:999px}.nav-links a:hover{background:#f7e8e3}
+.browse-bar{display:none!important}
+@media(max-width:640px){.header-top{padding:12px 14px 8px}.brand-logo img{width:44px;height:44px}.brand-name{font-size:24px}.brand-tag{font-size:10px}.nav-inner{padding:0 8px}.nav-links a{font-size:12px;padding:11px 10px}.announce-inner{justify-content:center;text-align:center}}

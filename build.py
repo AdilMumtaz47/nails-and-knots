@@ -394,7 +394,7 @@ def page_shell(title, meta_desc, body_html, extra_head="", nav_cats=None, og_ima
 <span class="brand-tag">DIY PROJECT IDEAS</span></a>
 </div><nav class="main-nav"><div class="nav-inner"><div class="nav-links">{nav_links}</div>
 <button class="nav-search" type="button" id="search-open" aria-label="Search" aria-haspopup="dialog" title="Search"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg></button>
-</div></nav><div class="browse-bar"><div class="browse-inner"><span class="browse-label">Browse by</span>{browse_links}</div></div></header>
+</div></nav></header>
 <main>
 {body_html}
 </main>
