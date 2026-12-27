@@ -1,5 +1,5 @@
 ---
-title: "Terms and Conditions — Nails and Knots"
+title: "Terms and Conditions, Nails and Knots"
 slug: "terms-and-conditions"
 description: "Terms and conditions for using the Nails and Knots website."
 ---

@@ -1,7 +1,7 @@
 ---
-title: "Disclaimer — Nails and Knots"
+title: "Disclaimer, Nails and Knots"
 slug: "disclaimer"
-description: "Disclaimer for Nails and Knots — project ideas are for inspiration and personal use."
+description: "Disclaimer for Nails and Knots, project ideas are for inspiration and personal use."
 ---
 
 

@@ -1,7 +1,7 @@
 ---
-title: "Cookie Policy — Nails and Knots"
+title: "Cookie Policy, Nails and Knots"
 slug: "cookie-policy"
-description: "Cookie policy for Nails and Knots — the site sets no tracking cookies."
+description: "Cookie policy for Nails and Knots, the site sets no tracking cookies."
 ---
 
 

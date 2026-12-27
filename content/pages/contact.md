@@ -1,7 +1,7 @@
 ---
-title: "Contact — Nails and Knots"
+title: "Contact, Nails and Knots"
 slug: "contact"
-description: "Get in touch with Nails and Knots — send a message through the contact form, or reach us on Pinterest."
+description: "Get in touch with Nails and Knots, send a message through the contact form, or reach us on Pinterest."
 ---
 
 
@@ -13,9 +13,9 @@ You can reach Nails and Knots two ways: use the form below, or send a message vi
 
 ## What you can write about
 
-- **Project requests** — a project or material you'd like to see covered in a future list
-- **Corrections** — a mistake you spotted in one of the lists
-- **Photo credit questions** — anything about a photo used on the site
+- **Project requests**, a project or material you'd like to see covered in a future list
+- **Corrections**, a mistake you spotted in one of the lists
+- **Photo credit questions**, anything about a photo used on the site
 
 ## A quick note
 

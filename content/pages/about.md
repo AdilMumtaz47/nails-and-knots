@@ -1,5 +1,5 @@
 ---
-title: "About — Nails and Knots"
+title: "About, Nails and Knots"
 slug: "about"
 description: "Nails and Knots is a DIY project site with 30 ideas per list, made to be saved and actually made at home."
 ---

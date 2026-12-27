@@ -106,7 +106,7 @@
       document.body.style.overflow = "hidden";
       input.focus();
       loadIndex().then(function (data) {
-        hint.textContent = "Search " + data.length + " lists — try “vase”, “mason jar” or “coasters”.";
+        hint.textContent = "Search " + data.length + " lists, try “vase”, “mason jar” or “coasters”.";
         if (input.value.trim()) render(input.value);
       });
     }

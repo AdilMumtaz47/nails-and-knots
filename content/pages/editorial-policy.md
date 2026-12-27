@@ -1,5 +1,5 @@
 ---
-title: "Editorial Policy — Nails and Knots"
+title: "Editorial Policy, Nails and Knots"
 slug: "editorial-policy"
 description: "How Nails and Knots chooses topics and puts its project lists together."
 ---
