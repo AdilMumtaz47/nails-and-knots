@@ -1061,7 +1061,7 @@ def build_home(articles, announce_html=""):
         "Each list shows the finished look first, then plain steps and tips, "
         "so you can pick a project and save it for making at home.</p></section>"
     )
-    body = f"{intro}{hero}{trending_html}{grid}"
+    body = f"{hero}{intro}{trending_html}{grid}"
     with open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8") as f:
         f.write(page_shell(SITE_NAME + ", DIY Project Ideas", SITE_DESC, body,
                            nav_cats=nav_cats, og_image=SITE_URL + LOGO_URL,

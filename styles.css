@@ -357,3 +357,17 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{o
 .meta-line a{color:inherit}
 @media(max-width:640px){.home-intro{margin:22px auto 20px}.home-intro h1{font-size:28px}.home-intro p{font-size:16px}[id]{scroll-margin-top:150px}}
 .article-card.static-card{margin-top:0}
+
+/* Compact mobile header Dec 28 2026, same treatment as Cozy Nest. */
+@media(max-width:640px){
+.announce-inner{flex-wrap:nowrap;justify-content:space-between;padding:7px 10px;gap:8px}
+.announce-text{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px}
+.announce-follow{flex:0 0 auto;padding:6px 10px!important;font-size:12px!important}
+.header-top{flex-direction:row;justify-content:center;align-items:center;padding:10px 14px 8px;gap:10px;text-align:left}
+.brand-logo img{width:42px;height:42px}
+.brand-name{font-size:23px;text-align:left}
+.brand-tag{text-align:left;font-size:9px;letter-spacing:1.2px}
+.main-nav .nav-links a{padding:10px 10px}
+.home-intro{margin:20px auto 18px}
+.feature{margin-top:14px}
+}
