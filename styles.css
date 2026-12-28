@@ -371,3 +371,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{o
 .home-intro{margin:20px auto 18px}
 .feature{margin-top:14px}
 }
+
+/* Brand tagline exact centre Dec 28 2026. */
+.brand{display:block;text-align:center}
+.brand-name{display:block;text-align:center}
+.brand-tag{text-align:center;text-indent:1.5px}
+@media(max-width:640px){.brand-name{text-align:center}.brand-tag{text-align:center;text-indent:1.2px}}
