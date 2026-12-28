@@ -6,8 +6,8 @@ keyword: "diy floating shelf ideas easy"
 category: "Wall Decor"
 date: "2026-12-17"
 images:
-  - file: "thick-wood-floating-shelves-green-wall.jpg"
-    alt: "Two thick pale wood floating shelves on a green wall with a small plant, a glass carafe and books"
+  - file: "blue-hexagon-wall-shelves-plants.jpg"
+    alt: "Three blue hexagon wall shelves with small potted plants on a grey wall"
   - file: "three-wood-shelves-above-sofa-plants.jpg"
     alt: "Three narrow wood shelves above a sofa with terracotta plants, bottles and books"
   - file: "kitchen-wood-shelves-white-tile.jpg"
@@ -32,8 +32,8 @@ images:
     alt: "Wood corner floating shelves with a long trailing plant beside a bedroom doorway"
   - file: "picture-ledge-shelf-fairy-lights.jpg"
     alt: "A wood picture ledge with a framed print, dried flowers and fairy lights above"
-  - file: "blue-hexagon-wall-shelves-plants.jpg"
-    alt: "Three blue hexagon wall shelves with small potted plants on a grey wall"
+  - file: "thick-wood-floating-shelves-green-wall.jpg"
+    alt: "Two thick pale wood floating shelves on a green wall with a small plant, a glass carafe and books"
   - file: "rustic-floating-shelves-desk-wall.jpg"
     alt: "Three rustic wood floating shelves with bottles and small decor above a glass desk"
   - file: "brick-wall-wood-shelves-books.jpg"
@@ -74,15 +74,15 @@ A floating shelf is a board fixed to the wall with hidden brackets, so it looks 
 
 The list below has 30 diy floating shelf ideas easy enough for a weekend, each one with a real photo. Some photos show true hidden bracket shelves, and some show close cousins with slim brackets, straps, crates or frames, and the text says so honestly. Start with one shelf, live with it for a week, then add more if the wall still asks for them.
 
-## 1. Thick Wood Floating Shelves on a Green Wall
+## 1. Blue Hexagon Wall Shelves with Small Plants
 
-Thick pale boards look calm against a deep green wall, and the hidden fixings keep the lines clean. The photo shows two chunky shelves with a small leafy plant, a glass carafe and a short stack of books, with plenty of empty wall around them.
+Hexagon shelves bring shape to a plain wall and suit small plants perfectly. The photo shows three blue rimmed hexagons with tiny pots on a grey wall. They are box shelves rather than flat floating boards, but they hang with the same hidden fixing idea.
 
-Cut two thick boards to the same length and sand every edge smooth. Fix a hidden bracket rail to the wall studs or use strong wall plugs, then slide each board onto the rail. Style with one plant and one stack of books so the wood stays the hero.
+Build hexagons from six short boards mitred at each corner, or paint ready made ones in a bold colour. Hang three in a loose triangle. Keep pots small so the shape stays the star.
 
-![Two thick pale wood floating shelves on a green wall with a small plant, a glass carafe and books](/images/diy-floating-shelf-ideas-easy/thick-wood-floating-shelves-green-wall.jpg)
+![Three blue hexagon wall shelves with small potted plants on a grey wall](/images/diy-floating-shelf-ideas-easy/blue-hexagon-wall-shelves-plants.jpg)
 
-> TIP:QUICK: Mark stud positions before you drill. A shelf fixed into studs holds far more than one fixed into plaster alone.
+> TIP:CHECK: Hang hexagons in a triangle; Keep pots tiny; Paint rims one bold colour
 
 ## 2. Three Wood Shelves Above a Sofa with Plants
 
@@ -204,15 +204,15 @@ Make a ledge from a board with a thin strip fixed along the front edge. Lean fra
 
 > TIP:QUICK: Add a thin front lip to a plain board. That small strip turns it into a safe picture ledge.
 
-## 14. Blue Hexagon Wall Shelves with Small Plants
+## 14. Thick Wood Floating Shelves on a Green Wall
 
-Hexagon shelves bring shape to a plain wall and suit small plants perfectly. The photo shows three blue rimmed hexagons with tiny pots on a grey wall. They are box shelves rather than flat floating boards, but they hang with the same hidden fixing idea.
+Thick pale boards look calm against a deep green wall, and the hidden fixings keep the lines clean. The photo shows two chunky shelves with a small leafy plant, a glass carafe and a short stack of books, with plenty of empty wall around them.
 
-Build hexagons from six short boards mitred at each corner, or paint ready made ones in a bold colour. Hang three in a loose triangle. Keep pots small so the shape stays the star.
+Cut two thick boards to the same length and sand every edge smooth. Fix a hidden bracket rail to the wall studs or use strong wall plugs, then slide each board onto the rail. Style with one plant and one stack of books so the wood stays the hero.
 
-![Three blue hexagon wall shelves with small potted plants on a grey wall](/images/diy-floating-shelf-ideas-easy/blue-hexagon-wall-shelves-plants.jpg)
+![Two thick pale wood floating shelves on a green wall with a small plant, a glass carafe and books](/images/diy-floating-shelf-ideas-easy/thick-wood-floating-shelves-green-wall.jpg)
 
-> TIP:CHECK: Hang hexagons in a triangle; Keep pots tiny; Paint rims one bold colour
+> TIP:QUICK: Mark stud positions before you drill. A shelf fixed into studs holds far more than one fixed into plaster alone.
 
 ## 15. Rustic Floating Shelves Above a Desk
 

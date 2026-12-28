@@ -6,8 +6,8 @@ keyword: "diy herb garden ideas indoor easy"
 category: "Indoor Garden"
 date: "2026-12-15"
 images:
-  - file: "terracotta-herb-pots-on-cabinet.jpg"
-    alt: "Five small terracotta pots with young green plants and paper labels in a row on a wooden cabinet"
+  - file: "mixed-herbs-growing-close.jpg"
+    alt: "Basil, oregano and silvery herb leaves growing close together in a shared planter"
   - file: "thyme-pot-on-windowsill.jpg"
     alt: "A thyme plant in a weathered terracotta pot with a saucer on a sunny windowsill"
   - file: "thyme-terracotta-pot-marble-steps.jpg"
@@ -22,8 +22,8 @@ images:
     alt: "Tall chives and leafy green herbs growing beside a kitchen pot with a lid"
   - file: "herb-seedlings-small-pots-window.jpg"
     alt: "Small pots and trays of young green herb seedlings near a bright window"
-  - file: "mixed-herbs-growing-close.jpg"
-    alt: "Basil, oregano and silvery herb leaves growing close together in a shared planter"
+  - file: "terracotta-herb-pots-on-cabinet.jpg"
+    alt: "Five small terracotta pots with young green plants and paper labels in a row on a wooden cabinet"
   - file: "celery-regrowing-metal-pot-sill.jpg"
     alt: "A celery base regrowing green stalks in a galvanised metal pot on a windowsill"
   - file: "herb-pots-balcony-sill-seed-tray.jpg"
@@ -74,15 +74,15 @@ Fresh herbs make plain food taste alive, and you do not need a garden outside to
 
 The list below has 30 diy herb garden ideas indoor easy enough for a first try, each one with a real photo to show the pot, the plant and the place it suits. Some ideas are simple pots on a sill, some are seed trays and hanging pots, and a few show the care jobs that keep herbs healthy. Start with one or two pots, give them your brightest window, and add more once the first plants are growing well.
 
-## 1. A Row of Small Terracotta Herb Pots on a Cabinet
+## 1. Mixed Herbs Growing Close Together
 
-A row of small pots on top of a cabinet is a simple way to start a herb garden indoors. The photo shows five young plants in terracotta pots on a wooden cabinet, with plain wall behind them and plenty of empty space above. The pots are small, so the whole garden takes up very little room.
+A shared planter of mixed herbs gives you several flavours in one place. The photo shows basil leaves in front, small oregano leaves above them and silvery foliage at the sides, all growing close together. The mix of leaf shapes and greens looks rich even in a small space.
 
-Choose five small terracotta pots with drainage holes and fill them with light potting soil. Plant one herb in each pot, such as basil, mint, oregano, thyme and parsley, and tie a paper label to each pot so you know what is growing. Line the pots up where daylight reaches them and turn them every few days so the stems grow straight.
+Choose herbs that like the same water and light, such as basil, oregano and thyme in bright sun. Leave gaps between the young plants, because they will fill the space faster than you expect. Keep mint out of a shared planter, since its roots will crowd out the rest.
 
-![Five small terracotta pots with young green plants and paper labels in a row on a wooden cabinet](/images/diy-herb-garden-ideas-indoor-easy/terracotta-herb-pots-on-cabinet.jpg)
+![Basil, oregano and silvery herb leaves growing close together in a shared planter](/images/diy-herb-garden-ideas-indoor-easy/mixed-herbs-growing-close.jpg)
 
-> TIP:QUICK: Label every pot on the day you plant it. Young herbs look alike, and a small paper tag saves guesswork later.
+> TIP:GUIDE: Herbs: basil, oregano and thyme together | Planter: one wide pot or wooden box | Best place: the sunniest window or balcony door
 
 ## 2. Thyme in a Terracotta Pot on a Windowsill
 
@@ -154,15 +154,15 @@ Sow herb seeds in small pots of fine seed soil and keep them moist under a clear
 
 > TIP:CHECK: Sow seeds in fine moist soil; Move pots to bright light once sprouts show; Thin out weak seedlings early
 
-## 9. Mixed Herbs Growing Close Together
+## 9. A Row of Small Terracotta Herb Pots on a Cabinet
 
-A shared planter of mixed herbs gives you several flavours in one place. The photo shows basil leaves in front, small oregano leaves above them and silvery foliage at the sides, all growing close together. The mix of leaf shapes and greens looks rich even in a small space.
+A row of small pots on top of a cabinet is a simple way to start a herb garden indoors. The photo shows five young plants in terracotta pots on a wooden cabinet, with plain wall behind them and plenty of empty space above. The pots are small, so the whole garden takes up very little room.
 
-Choose herbs that like the same water and light, such as basil, oregano and thyme in bright sun. Leave gaps between the young plants, because they will fill the space faster than you expect. Keep mint out of a shared planter, since its roots will crowd out the rest.
+Choose five small terracotta pots with drainage holes and fill them with light potting soil. Plant one herb in each pot, such as basil, mint, oregano, thyme and parsley, and tie a paper label to each pot so you know what is growing. Line the pots up where daylight reaches them and turn them every few days so the stems grow straight.
 
-![Basil, oregano and silvery herb leaves growing close together in a shared planter](/images/diy-herb-garden-ideas-indoor-easy/mixed-herbs-growing-close.jpg)
+![Five small terracotta pots with young green plants and paper labels in a row on a wooden cabinet](/images/diy-herb-garden-ideas-indoor-easy/terracotta-herb-pots-on-cabinet.jpg)
 
-> TIP:GUIDE: Herbs: basil, oregano and thyme together | Planter: one wide pot or wooden box | Best place: the sunniest window or balcony door
+> TIP:QUICK: Label every pot on the day you plant it. Young herbs look alike, and a small paper tag saves guesswork later.
 
 ## 10. Celery Regrowing in a Metal Pot on a Sill
 
