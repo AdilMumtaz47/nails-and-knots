@@ -1,7 +1,7 @@
 ---
-title: "30 Easy DIY Coasters Ideas"
+title: "30 Easy DIY Coasters Ideas to Make and Gift at Home"
 slug: "easy-diy-coasters-ideas"
-description: "30 easy diy coasters ideas with painted wood, crochet, resin, cork, woven rope and marble shapes to copy at home for mugs, glasses and teapots."
+description: "Make 30 easy DIY coasters at home with painted wood, crochet, cork, woven rope and resin shapes that protect tables and make lovely gifts."
 keyword: "easy diy coasters ideas"
 category: "Coasters"
 date: "2026-12-27"
@@ -68,11 +68,15 @@ images:
     alt: "Speckled round stone coasters with a brown glass bottle"
 ---
 
-# 30 Easy DIY Coasters Ideas
+# 30 Easy DIY Coasters Ideas to Make and Gift at Home
+
+The easiest DIY coasters are painted wood slices or crochet rounds, because both need only simple supplies and finish fast. These 30 ideas show wood, cork, yarn, rope, resin and stone shapes for mugs, glasses and teapots.
 
 A good coaster saves the table and makes a drink feel welcome. Most shapes below are simple to copy with wood, cork, yarn, rope, resin and leftover tile.
 
 The list has 30 easy diy coasters ideas with real photos of painted, crocheted, woven and stone pieces. Some photos show finished pieces rather than handmade ones, and the text treats them honestly as shapes to copy at home. Start with the drink you make most often, then build a matching set for guests.
+
+Pair a new set with our [DIY vase ideas for every room](/posts/diy-vase-ideas/) or dress the whole table with our [DIY New Year table decor ideas](/posts/diy-new-year-table-decor-ideas/).
 
 ## 1. Painted Wood Slice Coasters
 

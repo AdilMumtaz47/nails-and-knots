@@ -1087,7 +1087,7 @@ def build_categories(articles, announce_html=""):
             "@context": "https://schema.org", "@type": "CollectionPage",
             "@id": cat_url + "#webpage", "url": cat_url,
             "name": f"{cat} DIY project ideas",
-            "description": f"{cat} DIY projects from {SITE_NAME}, hands on ideas you can make at home.",
+            "description": f"Browse {cat} DIY ideas from {SITE_NAME}, with real photos, plain steps and tips for making projects at home and saving favourites.",
             "inLanguage": "en", "isPartOf": {"@id": WEBSITE_ID},
             "mainEntity": {"@type": "ItemList", "numberOfItems": len(items),
                            "itemListElement": [
@@ -1101,7 +1101,7 @@ def build_categories(articles, announce_html=""):
         os.makedirs(out_dir, exist_ok=True)
         with open(os.path.join(out_dir, "index.html"), "w", encoding="utf-8") as f:
             f.write(page_shell(f"{cat} DIY Project Ideas, {SITE_NAME}",
-                               f"{cat} DIY projects from {SITE_NAME}, hands on ideas you can make at home.",
+                               f"Browse {cat} DIY ideas from {SITE_NAME}, with real photos, plain steps and tips for making projects at home and saving favourites.",
                                body, extra_head=schema, nav_cats=nav_cats,
                                og_image=SITE_URL + LOGO_URL,
                                announce_html=announce_html, canonical=cat_url))
