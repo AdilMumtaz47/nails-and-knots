@@ -1,7 +1,7 @@
 ---
-title: "10 DIY Photo Frame Ideas in Cardboard"
+title: "10 DIY Cardboard Photo Frame Ideas, Easy Step by Step"
 slug: "diy-photo-frame-ideas-cardboard"
-description: "10 diy photo frame ideas in cardboard, trace, cut, glue and decorate a frame by hand, with simple supplies and honest photos of each step."
+description: "Make 10 easy DIY photo frames from cardboard with simple tools and honest step photos. Trace, cut, glue and decorate a frame at home, most in under an hour."
 keyword: "diy photo frame ideas cardboard"
 category: "Frames"
 date: "2026-12-10"
@@ -28,9 +28,9 @@ images:
     alt: "A child drawing on a large cardboard sheet"
 ---
 
-# 10 DIY Photo Frame Ideas in Cardboard
+# 10 DIY Cardboard Photo Frame Ideas, Easy Step by Step
 
-These diy photo frame ideas in cardboard cover the whole making journey, from tracing a template to hanging the finished frame. Every idea below uses cardboard, paper and glue, and none of them needs special tools or skills. A frame you make yourself has a warmth that a shop bought one never quite matches, and it costs almost nothing.
+You can make a DIY photo frame from cardboard by tracing a template, cutting the shape, gluing the layers together and decorating the front. These diy photo frame ideas in cardboard cover the whole making journey, from tracing a template to hanging the finished frame. Every idea below uses cardboard, paper and glue, and none of them needs special tools or skills. A frame you make yourself has a warmth that a shop bought one never quite matches, and it costs almost nothing.
 
 This list is short on purpose, with ten ideas and ten honest photos. Each idea matches what its photo actually shows, so what you see is what you will make. Pick one idea, gather the supplies, and start this evening. Most of these take under an hour.
 

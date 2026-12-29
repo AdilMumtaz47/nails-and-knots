@@ -1,7 +1,7 @@
 ---
-title: "How to Remove Press On Nails at Home Without Damage"
+title: "How to Remove Press On Nails at Home, Easy and Safe"
 slug: "how-to-remove-press-on-nails"
-description: "Learn how to remove press on nails at home without damage using warm soapy water, oil and a wooden stick, with simple after care for healthy natural nails."
+description: "Remove press on nails at home without damage by soaking in warm soapy water with oil, lifting gently with a wooden stick and caring for your natural nails."
 ---
 
 Press on nails come off best with warm water, a little oil and patience. Soaking loosens the glue, and a wooden stick lifts each nail gently once the edge moves. Pulling them off dry can strip the surface of your natural nail, so give the soak time to work.

@@ -1,7 +1,7 @@
 ---
-title: "How to Take Off Acrylic Nails Without Acetone at Home"
+title: "How to Remove Acrylic Nails Without Acetone at Home"
 slug: "remove-acrylic-nails-without-acetone"
-description: "Learn how to take off acrylic nails without acetone at home with warm soapy water, gentle filing and patience, plus simple care tips to protect your natural nails."
+description: "Remove acrylic nails without acetone at home with warm soapy water, gentle filing and patience. Follow the safe steps and after care to protect natural nails."
 ---
 
 You can take off acrylic nails without acetone at home, but the safe way is slow and gentle. Warm soapy water softens the edge, careful filing thins the acrylic, and patience does the rest. Never pull or pry hard, because that can tear your natural nail and leave it sore for weeks.
