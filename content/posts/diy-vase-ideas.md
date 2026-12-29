@@ -1,7 +1,7 @@
 ---
-title: "30 DIY Vase Ideas for Every Room"
+title: "30 DIY Vase Ideas for Every Room, Easy and Pretty"
 slug: "diy-vase-ideas"
-description: "30 DIY vase ideas for every room, painted bottles, clay vases, recycled tins and clear glass, each one easy to make with simple supplies."
+description: "Make 30 DIY vases for every room from painted bottles, clay, recycled tins and clear glass, each one easy with simple supplies you may already have."
 keyword: "diy vase ideas"
 category: "Vases"
 date: "2026-12-10"
@@ -68,11 +68,15 @@ images:
     alt: "Hanging wall vase pocket in cream ceramic with trailing green leaves"
 ---
 
-# 30 DIY Vase Ideas for Every Room
+# 30 DIY Vase Ideas for Every Room, Easy and Pretty
+
+The easiest DIY vase is a painted bottle or a glass jar wrapped in twine, ready for flowers in minutes. These 30 ideas cover painted glass, soft clay, recycled tins and bottles, clear glass, paper and fabric for every room.
 
 These diy vase ideas turn plain bottles, jars and pots into pieces you will be proud to show. Every idea below uses supplies you can find at home or buy for very little, and none of them needs special tools or skills. A vase you make yourself has a warmth that a shop bought one never quite matches, and it costs a fraction of the price.
 
 The list covers painted glass, soft clay, recycled tins and bottles, clear glass, paper and fabric, so there is something here for every room and every style. Pick one idea, gather the supplies, and start this weekend. Most of these take under an hour, and the room will feel different the moment the flowers go in.
+
+Set a vase beside our [DIY mason jar centerpieces and candle holders](/posts/diy-mason-jar-candle-holder-ideas/), and protect the table with our [easy DIY coasters ideas](/posts/easy-diy-coasters-ideas/).
 
 ## 1. Painted Glass Bottle Vase
 

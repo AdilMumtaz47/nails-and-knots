@@ -1,7 +1,7 @@
 ---
-title: "30 DIY Paper Crafts Room Decor Ideas"
+title: "30 DIY Paper Craft Room Decor Ideas, Easy and Pretty"
 slug: "diy-paper-crafts-room-decor"
-description: "30 diy paper crafts room decor ideas to make by hand at home, paper flowers, garlands, origami cranes, paper lanterns and snowflakes, each one simple and full of charm."
+description: "Decorate a room with 30 DIY paper craft ideas, from paper flowers and garlands to origami cranes, lanterns and snowflakes you can make at home."
 keyword: "diy paper crafts room decor"
 category: "Wall Decor"
 date: "2026-12-11"
@@ -68,11 +68,15 @@ images:
     alt: "Vintage paper collage scrolls made from old book pages and clippings hanging on a wall"
 ---
 
-# 30 DIY Paper Crafts Room Decor Ideas
+# 30 DIY Paper Craft Room Decor Ideas, Easy and Pretty
+
+The easiest paper room decor is a garland or a wall of paper flowers, because a few sheets, scissors and string can change a room fast. These 30 ideas show flowers, garlands, origami cranes, lanterns and snowflakes in real rooms.
 
 Paper is the cheapest craft material in the house, and it can change a room more than paint. A few sheets of coloured paper, a pair of scissors and some string are enough to make flowers, garlands, lanterns and snowflakes that look like they came from a shop.
 
 The list below has 30 diy paper crafts room decor ideas, each one with a real photo to show what it looks like in a room. Pick one idea, gather the paper, and start this evening. Most of these take under an hour, and the room will feel different the moment the last piece goes up.
+
+Mix paper with cord from our [DIY macrame wall hanging ideas](/posts/diy-macrame-wall-hanging-ideas/), and add a handmade frame with our [DIY cardboard photo frame ideas](/posts/diy-photo-frame-ideas-cardboard/).
 
 ## 1. Paper Flower Wall in Green and Blush
 

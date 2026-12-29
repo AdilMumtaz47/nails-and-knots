@@ -1,7 +1,7 @@
 ---
 title: "30 Homemade Christmas Ornament Ideas, Rustic and Easy"
 slug: "homemade-christmas-ornaments-diy-rustic"
-description: "30 homemade christmas ornaments diy rustic ideas to make by hand, wood slices, dried orange, cinnamon, pinecones and felt, each one simple and full of country charm."
+description: "Make 30 rustic homemade Christmas ornaments by hand with wood slices, dried orange, cinnamon, pinecones and felt, each one simple and full of charm."
 keyword: "homemade christmas ornaments diy rustic"
 category: "Christmas Crafts"
 date: "2026-12-10"
@@ -70,9 +70,13 @@ images:
 
 # 30 Homemade Christmas Ornament Ideas, Rustic and Easy
 
+The easiest rustic Christmas ornaments are dried orange slices, cinnamon bundles and painted wood slices hung with ribbon. These 30 ideas use wood, felt, dried orange, cinnamon, pinecones and burlap, with easy projects for children too.
+
 These homemade christmas ornaments diy rustic ideas turn plain natural materials into ornaments that look like they came from a country cottage. Every idea below is a project you make by hand, with wood, felt, dried orange, cinnamon, pinecones and burlap, and none of them needs special tools or skills. An ornament you make yourself has a warmth that a shop bought bauble never quite matches, and it costs a fraction of the price.
 
 The list covers wood slices, salt dough, paper stars, dried fruit and easy projects for children, so there is something here for every age and every skill. Pick one idea, gather the supplies, and start this evening. Most of these take under half an hour, and the tree will feel different the moment they are hanging on it.
+
+Add paper stars from our [DIY Christmas paper craft ideas](/posts/diy-paper-crafts-christmas/), and dress the table with our [easy DIY winter centerpiece ideas](/posts/diy-winter-centerpiece-ideas-easy/).
 
 ## 1. Painted Wood Slice Ornament for Kids
 

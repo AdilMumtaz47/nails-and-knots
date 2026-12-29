@@ -1,7 +1,7 @@
 ---
-title: "30 DIY Floating Shelf Ideas Easy"
+title: "30 Easy DIY Floating Shelf Ideas for Small Rooms"
 slug: "diy-floating-shelf-ideas-easy"
-description: "30 diy floating shelf ideas easy for kitchens, living rooms and desks, thick wood boards, picture ledges, corner shelves, plant shelves and crate clusters."
+description: "Add storage with 30 easy DIY floating shelf ideas for kitchens, living rooms and desks, from thick wood boards to picture ledges and corner shelves."
 keyword: "diy floating shelf ideas easy"
 category: "Wall Decor"
 date: "2026-12-17"
@@ -68,11 +68,15 @@ images:
     alt: "A pale wood shelf with a potted plant and a framed photo against a warm wall"
 ---
 
-# 30 DIY Floating Shelf Ideas Easy
+# 30 Easy DIY Floating Shelf Ideas for Small Rooms
+
+A floating shelf is a board fixed with hidden brackets, so it gives storage and display without taking floor space. These 30 ideas cover kitchens, living rooms and desks, with wood boards, picture ledges, corner shelves and crate clusters.
 
 A floating shelf is a board fixed to the wall with hidden brackets, so it looks like it floats with nothing under it. It gives storage and display without taking floor space, which makes it perfect for small rooms, kitchens and desk corners. One board, a drill and a level are enough for a first try.
 
 The list below has 30 diy floating shelf ideas easy enough for a weekend, each one with a real photo. Some photos show true hidden bracket shelves, and some show close cousins with slim brackets, straps, crates or frames, and the text says so honestly. Start with one shelf, live with it for a week, then add more if the wall still asks for them.
+
+Style the shelf with our [DIY vase ideas for every room](/posts/diy-vase-ideas/), and fill the wall around it with our [aesthetic DIY wall decor ideas](/posts/diy-wall-decor-ideas-aesthetic/).
 
 ## 1. Blue Hexagon Wall Shelves with Small Plants
 

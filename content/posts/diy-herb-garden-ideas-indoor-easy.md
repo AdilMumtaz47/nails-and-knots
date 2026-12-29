@@ -1,7 +1,7 @@
 ---
 title: "30 DIY Herb Garden Ideas for Easy Indoor Growing"
 slug: "diy-herb-garden-ideas-indoor-easy"
-description: "30 diy herb garden ideas indoor easy to grow at home, basil and thyme pots, windowsill herbs, seed trays, hanging mint and simple care tips for fresh leaves all year."
+description: "Grow fresh leaves at home with 30 easy indoor DIY herb garden ideas, from basil and thyme pots to windowsill herbs, seed trays and hanging mint."
 keyword: "diy herb garden ideas indoor easy"
 category: "Indoor Garden"
 date: "2026-12-15"
@@ -70,9 +70,13 @@ images:
 
 # 30 DIY Herb Garden Ideas for Easy Indoor Growing
 
+You can grow herbs indoors on a sunny windowsill or bright kitchen counter, starting with basil, thyme, mint or parsley in small pots. These 30 ideas show windowsill pots, seed trays, hanging mint and simple care for fresh leaves all year.
+
 Fresh herbs make plain food taste alive, and you do not need a garden outside to grow them. A sunny windowsill, a kitchen counter or one bright corner is enough for basil, thyme, mint and parsley in small pots. The plants cost little, they smell wonderful, and you can pick a few leaves whenever a meal needs them.
 
 The list below has 30 diy herb garden ideas indoor easy enough for a first try, each one with a real photo to show the pot, the plant and the place it suits. Some ideas are simple pots on a sill, some are seed trays and hanging pots, and a few show the care jobs that keep herbs healthy. Start with one or two pots, give them your brightest window, and add more once the first plants are growing well.
+
+Give taller plants a home with our [DIY tiered plant stand ideas](/posts/diy-tiered-plant-stand-ideas/), and add light nearby with our [easy DIY lamp ideas](/posts/diy-lamp-ideas-easy/).
 
 ## 1. Mixed Herbs Growing Close Together
 

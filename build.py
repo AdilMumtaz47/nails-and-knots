@@ -1068,6 +1068,21 @@ def build_home(articles, announce_html=""):
                            announce_html=announce_html, canonical=SITE_URL + "/"))
 
 
+CAT_TITLES = {
+    "Candle Holders": "DIY Candle Holder Ideas, Easy Projects to Make at Home",
+    "Christmas Crafts": "DIY Christmas Craft Ideas, Easy Projects to Make at Home",
+    "Coasters": "Easy DIY Coasters Ideas, Pretty Projects to Make at Home",
+    "Frames": "DIY Photo Frame Ideas, Easy Projects to Make at Home",
+    "Indoor Garden": "DIY Indoor Garden Ideas, Easy Projects to Grow at Home",
+    "Jewelry Organizers": "DIY Jewelry Organizer Ideas, Tidy Projects for Home",
+    "Lamps": "Easy DIY Lamp Ideas, Warm Projects to Make at Home",
+    "New Year Crafts": "DIY New Year Craft Ideas, Party Projects to Make at Home",
+    "Plant Stands": "DIY Plant Stand Ideas, Easy Projects to Build at Home",
+    "Vases": "DIY Vase Ideas, Pretty Projects to Make for Every Room",
+    "Wall Decor": "DIY Wall Decor Ideas, Easy Projects to Make at Home",
+    "Winter Crafts": "DIY Winter Craft Ideas, Cosy Projects to Make at Home",
+}
+
 def build_categories(articles, announce_html=""):
     nav_cats = [(c, cat_slug(c)) for c in categories_of(articles)]
     for cat, items in categories_of(articles).items():
@@ -1100,7 +1115,7 @@ def build_categories(articles, announce_html=""):
         out_dir = os.path.join(ROOT, "categories", slug)
         os.makedirs(out_dir, exist_ok=True)
         with open(os.path.join(out_dir, "index.html"), "w", encoding="utf-8") as f:
-            f.write(page_shell(f"{cat} DIY Project Ideas, {SITE_NAME}",
+            f.write(page_shell(CAT_TITLES.get(cat, f"{cat} DIY Project Ideas, {SITE_NAME}"),
                                f"Browse {cat} DIY ideas from {SITE_NAME}, with real photos, plain steps and tips for making projects at home and saving favourites.",
                                body, extra_head=schema, nav_cats=nav_cats,
                                og_image=SITE_URL + LOGO_URL,
