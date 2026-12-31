@@ -1,0 +1,269 @@
+{
+  "redirects": [
+    {
+      "source": "/posts",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/categories",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/category/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/tag/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/author/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/page/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/feed",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/wp-sitemap.xml",
+      "destination": "/sitemap.xml",
+      "permanent": true
+    },
+    {
+      "source": "/sitemap_index.xml",
+      "destination": "/sitemap.xml",
+      "permanent": true
+    },
+    {
+      "source": "/diy-chunky-knit-blanket-ideas-easy",
+      "destination": "/posts/diy-chunky-knit-blanket-ideas-easy/",
+      "permanent": true
+    },
+    {
+      "source": "/diy-chunky-knit-blanket-ideas-easy/",
+      "destination": "/posts/diy-chunky-knit-blanket-ideas-easy/",
+      "permanent": true
+    },
+    {
+      "source": "/diy-dreamcatcher-ideas-easy",
+      "destination": "/posts/diy-dreamcatcher-ideas-easy/",
+      "permanent": true
+    },
+    {
+      "source": "/diy-dreamcatcher-ideas-easy/",
+      "destination": "/posts/diy-dreamcatcher-ideas-easy/",
+      "permanent": true
+    },
+    {
+      "source": "/diy-fairy-garden-ideas-easy",
+      "destination": "/posts/diy-fairy-garden-ideas-easy/",
+      "permanent": true
+    },
+    {
+      "source": "/diy-fairy-garden-ideas-easy/",
+      "destination": "/posts/diy-fairy-garden-ideas-easy/",
+      "permanent": true
+    },
+    {
+      "source": "/diy-floating-shelf-ideas-easy",
+      "destination": "/posts/diy-floating-shelf-ideas-easy/",
+      "permanent": true
+    },
+    {
+      "source": "/diy-floating-shelf-ideas-easy/",
+      "destination": "/posts/diy-floating-shelf-ideas-easy/",
+      "permanent": true
+    },
+    {
+      "source": "/diy-herb-garden-ideas-indoor-easy",
+      "destination": "/posts/diy-herb-garden-ideas-indoor-easy/",
+      "permanent": true
+    },
+    {
+      "source": "/diy-herb-garden-ideas-indoor-easy/",
+      "destination": "/posts/diy-herb-garden-ideas-indoor-easy/",
+      "permanent": true
+    },
+    {
+      "source": "/diy-jewelry-organizer-ideas-easy",
+      "destination": "/posts/diy-jewelry-organizer-ideas-easy/",
+      "permanent": true
+    },
+    {
+      "source": "/diy-jewelry-organizer-ideas-easy/",
+      "destination": "/posts/diy-jewelry-organizer-ideas-easy/",
+      "permanent": true
+    },
+    {
+      "source": "/diy-lamp-ideas-easy",
+      "destination": "/posts/diy-lamp-ideas-easy/",
+      "permanent": true
+    },
+    {
+      "source": "/diy-lamp-ideas-easy/",
+      "destination": "/posts/diy-lamp-ideas-easy/",
+      "permanent": true
+    },
+    {
+      "source": "/diy-macrame-wall-hanging-ideas",
+      "destination": "/posts/diy-macrame-wall-hanging-ideas/",
+      "permanent": true
+    },
+    {
+      "source": "/diy-macrame-wall-hanging-ideas/",
+      "destination": "/posts/diy-macrame-wall-hanging-ideas/",
+      "permanent": true
+    },
+    {
+      "source": "/diy-mason-jar-candle-holder-ideas",
+      "destination": "/posts/diy-mason-jar-candle-holder-ideas/",
+      "permanent": true
+    },
+    {
+      "source": "/diy-mason-jar-candle-holder-ideas/",
+      "destination": "/posts/diy-mason-jar-candle-holder-ideas/",
+      "permanent": true
+    },
+    {
+      "source": "/diy-mirror-decor-ideas-clay",
+      "destination": "/posts/diy-mirror-decor-ideas-clay/",
+      "permanent": true
+    },
+    {
+      "source": "/diy-mirror-decor-ideas-clay/",
+      "destination": "/posts/diy-mirror-decor-ideas-clay/",
+      "permanent": true
+    },
+    {
+      "source": "/diy-new-year-table-decor-ideas",
+      "destination": "/posts/diy-new-year-table-decor-ideas/",
+      "permanent": true
+    },
+    {
+      "source": "/diy-new-year-table-decor-ideas/",
+      "destination": "/posts/diy-new-year-table-decor-ideas/",
+      "permanent": true
+    },
+    {
+      "source": "/diy-paper-crafts-christmas",
+      "destination": "/posts/diy-paper-crafts-christmas/",
+      "permanent": true
+    },
+    {
+      "source": "/diy-paper-crafts-christmas/",
+      "destination": "/posts/diy-paper-crafts-christmas/",
+      "permanent": true
+    },
+    {
+      "source": "/diy-paper-crafts-room-decor",
+      "destination": "/posts/diy-paper-crafts-room-decor/",
+      "permanent": true
+    },
+    {
+      "source": "/diy-paper-crafts-room-decor/",
+      "destination": "/posts/diy-paper-crafts-room-decor/",
+      "permanent": true
+    },
+    {
+      "source": "/diy-pegboard-ideas-craft-room",
+      "destination": "/posts/diy-pegboard-ideas-craft-room/",
+      "permanent": true
+    },
+    {
+      "source": "/diy-pegboard-ideas-craft-room/",
+      "destination": "/posts/diy-pegboard-ideas-craft-room/",
+      "permanent": true
+    },
+    {
+      "source": "/diy-photo-frame-ideas-cardboard",
+      "destination": "/posts/diy-photo-frame-ideas-cardboard/",
+      "permanent": true
+    },
+    {
+      "source": "/diy-photo-frame-ideas-cardboard/",
+      "destination": "/posts/diy-photo-frame-ideas-cardboard/",
+      "permanent": true
+    },
+    {
+      "source": "/diy-tiered-plant-stand-ideas",
+      "destination": "/posts/diy-tiered-plant-stand-ideas/",
+      "permanent": true
+    },
+    {
+      "source": "/diy-tiered-plant-stand-ideas/",
+      "destination": "/posts/diy-tiered-plant-stand-ideas/",
+      "permanent": true
+    },
+    {
+      "source": "/diy-vase-ideas",
+      "destination": "/posts/diy-vase-ideas/",
+      "permanent": true
+    },
+    {
+      "source": "/diy-vase-ideas/",
+      "destination": "/posts/diy-vase-ideas/",
+      "permanent": true
+    },
+    {
+      "source": "/diy-wall-decor-ideas-aesthetic",
+      "destination": "/posts/diy-wall-decor-ideas-aesthetic/",
+      "permanent": true
+    },
+    {
+      "source": "/diy-wall-decor-ideas-aesthetic/",
+      "destination": "/posts/diy-wall-decor-ideas-aesthetic/",
+      "permanent": true
+    },
+    {
+      "source": "/diy-winter-centerpiece-ideas-easy",
+      "destination": "/posts/diy-winter-centerpiece-ideas-easy/",
+      "permanent": true
+    },
+    {
+      "source": "/diy-winter-centerpiece-ideas-easy/",
+      "destination": "/posts/diy-winter-centerpiece-ideas-easy/",
+      "permanent": true
+    },
+    {
+      "source": "/easy-diy-coasters-ideas",
+      "destination": "/posts/easy-diy-coasters-ideas/",
+      "permanent": true
+    },
+    {
+      "source": "/easy-diy-coasters-ideas/",
+      "destination": "/posts/easy-diy-coasters-ideas/",
+      "permanent": true
+    },
+    {
+      "source": "/homemade-christmas-ornaments-diy-rustic",
+      "destination": "/posts/homemade-christmas-ornaments-diy-rustic/",
+      "permanent": true
+    },
+    {
+      "source": "/homemade-christmas-ornaments-diy-rustic/",
+      "destination": "/posts/homemade-christmas-ornaments-diy-rustic/",
+      "permanent": true
+    }
+  ]
+}

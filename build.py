@@ -64,7 +64,7 @@ DESIGN_TOKENS = {
 # not just the newest one. Christmas first while it is December; rotate
 # later. build_home falls back to articles[0] if no article matches, so a
 # typo here never breaks the homepage.
-FEATURED_SLUG = "diy-new-year-table-decor-ideas"
+FEATURED_SLUG = "diy-fairy-garden-ideas-easy"
 LOGO_URL = "/images/logo.jpg"  # Logo designed Dec 10, 2026: twine wreath with hammer and nail, Cozy Nest style
 # TODO: Pinterest domain verification code — Adil to supply the meta tag
 # from the Nails and Knots Pinterest account (website claim). Paste the
@@ -1177,7 +1177,8 @@ def build_legacy_redirects(nav_cats, announce_html=""):
     Search Console impressions. Send them to the homepage with a
     canonical and meta refresh instead of a dead 404. Also write a
     helpful 404 page for any other old address."""
-    redirects = {"category/hair-care": "/"}
+    redirects = {"category/hair-care": "/", "posts": "/", "categories": "/",
+                 "blog": "/"}
     for slug, target in redirects.items():
         body = (f'<div class="article-layout"><div class="article-col">'
                 f'<article class="article-card static-card"><h1>This page has moved</h1>'
