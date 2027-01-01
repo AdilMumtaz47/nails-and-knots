@@ -45,15 +45,15 @@ WEBSITE_ID = SITE_URL + "/#website"
 DESIGN_TOKENS = {
     "ink": "#444444",        # charcoal text, from Shanty 2 Chic pages
     "muted": "#6f6257",      # warm grey-brown secondary text
-    "faint": "#96897a",      # faint warm grey
+    "faint": "#7d6f61",      # faint warm grey
     "wood_dark": "#3a2e26",  # dark warm brown (headings, nav text)
-    "wood": "#897263",       # warm taupe (footer), from Shanty 2 Chic pages
-    "wood_light": "#aa927f", # tan (announcement bar), from Shanty 2 Chic pages
+    "wood": "#74604f",       # warm taupe (footer), from Shanty 2 Chic pages
+    "wood_light": "#7a6353", # tan (announcement bar), from Shanty 2 Chic pages
     "cream": "#f7e8e3",      # pale blush hero background
     "bg": "#ffffff",         # white page background, like Shanty 2 Chic
     "card": "#ffffff",       # card white
     "line": "#d9d5cf",       # greige hairline borders, from Shanty 2 Chic pages
-    "accent": "#c58a8a",     # rose accent (links, buttons), from Shanty 2 Chic pages
+    "accent": "#a85f5f",     # rose accent (links, buttons), from Shanty 2 Chic pages
     "blush": "#dfb8b4",      # dusty blush (BROWSE BY filter bar), from Shanty 2 Chic pages
     "heading_font": "Georgia, 'Times New Roman', serif",
     "body_font": "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif",
@@ -865,7 +865,7 @@ def build_article(a, all_articles, announce_html=""):
         fim = m["images"][0]
         hero_html = (
             f'<div class="article-hero"><a class="pin-badge" href="{pin_url}" target="_blank" rel="noopener" aria-label="Save this idea on Pinterest">P</a>'
-            f'<img src="/images/{esc(slug)}/{esc(fim["file"])}" srcset="/images/{esc(slug)}/thumb.jpg 360w, /images/{esc(slug)}/thumb-720.jpg 720w, /images/{esc(slug)}/{esc(fim["file"])} 1024w" sizes="(max-width: 639px) 100vw, 1184px" alt="{esc(fim["alt"])}" width="1024" height="683" fetchpriority="high"></div>'
+            f'<img src="/images/{esc(slug)}/{esc(fim["file"])}" srcset="/images/{esc(slug)}/thumb.jpg 360w, /images/{esc(slug)}/thumb-720.jpg 720w, /images/{esc(slug)}/{esc(fim["file"])} 1024w" sizes="(max-width: 639px) calc(100vw - 28px), (max-width: 1255px) calc(100vw - 36px), 1184px" alt="{esc(fim["alt"])}" width="1024" height="683" fetchpriority="high"></div>'
         )
     # Sidebar: latest posts (3 stacked items, thumb above title).
     latest = [x for x in all_articles if x["meta"]["slug"] != slug][:3]
@@ -939,11 +939,23 @@ def thumb_for(slug, first_file):
         src = os.path.join(thumb_dir, first_file)
         im = Image.open(src).convert("RGB")
         w, h = im.size
-        for name, nw, q in (("thumb.jpg", 360, 70), ("thumb-720.jpg", 720, 80)):
+        # Display crops are landscape, so thumbs are centre cropped to
+        # 3/2 instead of shipping tall portrait pixels the browser hides.
+        crop_h = min(h, round(w * 2 / 3))
+        top = max(0, (h - crop_h) // 2)
+        cropped = im.crop((0, top, w, top + crop_h))
+        for name, nw, q in (("thumb.jpg", 360, 68), ("thumb-720.jpg", 720, 76)):
             path = os.path.join(thumb_dir, name)
-            if not os.path.exists(path):
-                nh = round(h * nw / w)
-                im.resize((nw, nh), Image.LANCZOS).save(path, "JPEG", quality=q)
+            stale = False
+            if os.path.exists(path):
+                try:
+                    with Image.open(path) as old_im:
+                        stale = old_im.size[1] > old_im.size[0]
+                except Exception:
+                    stale = True
+            if stale or not os.path.exists(path):
+                nh = round(nw * 2 / 3)
+                cropped.resize((nw, nh), Image.LANCZOS).save(path, "JPEG", quality=q, optimize=True, progressive=True)
                 print(f"thumb {slug}/{name} ({nw}x{nh})")
     except Exception as e:
         print(f"thumb SKIP {slug}: {e}")
@@ -960,7 +972,7 @@ def thumb_srcset(slug):
     if os.path.exists(small) and os.path.exists(large):
         return (f'srcset="/images/{esc(slug)}/thumb.jpg 360w, '
                 f'/images/{esc(slug)}/thumb-720.jpg 720w" '
-                f'sizes="(max-width: 639px) 100vw, (max-width: 959px) 50vw, 360px"')
+                f'sizes="(max-width: 639px) calc(100vw - 28px), (max-width: 959px) calc(50vw - 30px), 360px"')
     return ""
 
 
@@ -1030,7 +1042,7 @@ def build_home(articles, announce_html=""):
             thumb_for(fm["slug"], fim["file"])
             fimg = (f'<img src="/images/{esc(fm["slug"])}/{esc(fim["file"])}' + '" '
                     f'srcset="/images/{esc(fm["slug"])}/thumb.jpg 360w, /images/{esc(fm["slug"])}/thumb-720.jpg 720w, /images/{esc(fm["slug"])}/{esc(fim["file"])} 1024w" '
-                    f'sizes="(max-width: 639px) 100vw, 1184px" alt="{esc(fim["alt"])}" width="1024" height="683" fetchpriority="high">')
+                    f'sizes="(max-width: 639px) calc(100vw - 28px), (max-width: 1255px) calc(100vw - 36px), 1184px" alt="{esc(fim["alt"])}" width="1024" height="683" fetchpriority="high">')
             feat_pin = pin_create_url(
                 f"{SITE_URL}/posts/{fm['slug']}/",
                 f"{SITE_URL}/images/{fm['slug']}/{fim['file']}",

@@ -8,12 +8,12 @@
 :root {
   --ink: #444444;        /* charcoal text, from Shanty 2 Chic pages */
   --muted: #6f6257;      /* warm grey-brown secondary text */
-  --faint: #96897a;      /* faint warm grey */
-  --olive: #897263;      /* warm taupe (footer), from Shanty 2 Chic pages */
+  --faint: #7d6f61;      /* faint warm grey */
+  --olive: #74604f;      /* warm taupe (footer), from Shanty 2 Chic pages */
   --olive-dark: #3a2e26; /* dark warm brown (headings, nav text) */
-  --sage: #aa927f;       /* tan (announcement bar), from Shanty 2 Chic pages */
+  --sage: #7a6353;       /* tan (announcement bar), from Shanty 2 Chic pages */
   --sage-light: #dfb8b4; /* dusty blush (BROWSE BY bar), from Shanty 2 Chic pages */
-  --terra: #c58a8a;      /* rose accent, from Shanty 2 Chic pages */
+  --terra: #a85f5f;      /* rose accent, from Shanty 2 Chic pages */
   --bg: #ffffff;         /* white page background, like Shanty 2 Chic */
   --header-bg: #ffffff;  /* white header */
   --card: #ffffff;
@@ -348,7 +348,7 @@ figure img{aspect-ratio:3/2!important;height:auto;object-fit:cover}
    Dec 26 one menu and landscape crop rules above stay untouched. */
 .skip-link{position:absolute;left:16px;top:-60px;z-index:40;background:#3a2e26;color:#fff;padding:10px 16px;border-radius:999px;text-decoration:none;font-weight:700}
 .skip-link:focus{top:12px}
-a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #c58a8a;outline-offset:2px}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #a85f5f;outline-offset:2px}
 [id]{scroll-margin-top:165px}
 .home-intro{max-width:860px;margin:30px auto 26px;text-align:center}
 .home-intro h1{font-size:36px;line-height:1.2;margin:0 0 12px;color:#3a2e26}
@@ -389,3 +389,28 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{o
 /* Detailed SEO Jan 1 nav overflow guard */
 .main-nav{max-width:100%;overflow:hidden}.nav-inner{min-width:0;box-sizing:border-box}.nav-links{min-width:0;max-width:100%}
 @media(min-width:1024px){.main-nav .nav-links{flex-wrap:wrap;justify-content:center;overflow-x:visible}.main-nav .nav-links a{padding:10px 11px}}
+
+
+/* Accessibility Jan 1 2027. Contrast palette darkened above, every
+   standalone control gets a comfortable finger target with spacing. */
+.announce-inner{min-height:48px}
+.announce-text a{display:inline-flex;align-items:center;min-height:44px;padding:4px 2px}
+.announce-follow{min-height:44px;padding:10px 14px!important}
+.brand-logo{display:inline-flex;align-items:center;justify-content:center;min-width:48px;min-height:48px}
+.brand{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;min-height:48px;padding:2px 8px}
+.main-nav .nav-links{gap:4px}
+.main-nav .nav-links a{display:inline-flex;align-items:center;min-height:44px}
+.nav-search{min-width:48px;min-height:48px;justify-content:center;margin-left:4px}
+a.pin-badge{width:48px;height:44px}
+.footer-col a{display:flex;align-items:center;min-height:44px;margin:0;padding:6px 0}
+.footer-bottom a{display:inline-flex;align-items:center;min-height:44px;padding:6px 4px}
+.footer-search{min-height:48px}
+.footer-newsletter input[type="email"],.footer-newsletter button[type="submit"]{min-height:48px}
+.search-close{min-width:48px;min-height:48px}
+.crumb a{display:inline-flex;align-items:center;min-height:44px;padding:4px 6px}
+.toc li{padding:0}
+.toc a{display:flex;align-items:center;min-height:44px;padding:6px 4px}
+.back-link{display:inline-flex;align-items:center;min-height:44px;padding:6px 4px}
+.pin-btn{display:inline-flex;align-items:center;min-height:48px}
+.browse-bar a{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:640px){.announce-follow{padding:10px 12px!important}.main-nav .nav-links a{padding:11px 10px}}
