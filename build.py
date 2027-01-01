@@ -360,7 +360,7 @@ def md_to_html(body, meta):
                         title,
                     )
                     out.append(
-                        f'<figure><a class="pin-badge" href="{fig_pin}" target="_blank" rel="noopener">P</a>'
+                        f'<figure><a class="pin-badge" href="{fig_pin}" target="_blank" rel="noopener" aria-label="Save this idea on Pinterest">P</a>'
                         f'<img src="/images/{esc(meta["slug"])}/{esc(im["file"])}" '
                         f'alt="{esc(im["alt"])}" width="1024" height="683" loading="lazy" decoding="async">'
                         f"<figcaption>{esc(im['alt'])}</figcaption></figure>"
@@ -838,7 +838,7 @@ def build_article(a, all_articles, announce_html=""):
     if m.get("images"):
         fim = m["images"][0]
         hero_html = (
-            f'<div class="article-hero"><a class="pin-badge" href="{pin_url}" target="_blank" rel="noopener">P</a>'
+            f'<div class="article-hero"><a class="pin-badge" href="{pin_url}" target="_blank" rel="noopener" aria-label="Save this idea on Pinterest">P</a>'
             f'<img src="/images/{esc(slug)}/{esc(fim["file"])}" srcset="/images/{esc(slug)}/thumb.jpg 360w, /images/{esc(slug)}/thumb-720.jpg 720w, /images/{esc(slug)}/{esc(fim["file"])} 1024w" sizes="(max-width: 639px) 100vw, 1184px" alt="{esc(fim["alt"])}" width="1024" height="683" fetchpriority="high"></div>'
         )
     # Sidebar: latest posts (3 stacked items, thumb above title).
@@ -1014,7 +1014,7 @@ def build_home(articles, announce_html=""):
         # it — nested links are invalid HTML and the click would follow the
         # article). .feature is position:relative, so the badge still sits
         # over the top-left of the feature image, exactly as before.
-        badge = (f"<a class='pin-badge' href='{feat_pin}' target='_blank' rel='noopener'>P</a>"
+        badge = (f"<a class='pin-badge' href='{feat_pin}' target='_blank' rel='noopener' aria-label='Save this featured idea on Pinterest'>P</a>"
                  if feat_pin else "")
         hero = (
             f"<section class='feature'>{badge}<a href='/posts/{esc(fm['slug'])}/'>"
@@ -1032,7 +1032,7 @@ def build_home(articles, announce_html=""):
                          key=lambda kv: (kv[0] != "Christmas Crafts", -len(kv[1]), kv[0]))
         sections = []
         for cat, items in ordered:
-            cards = "".join(card_html(a) for a in items)
+            cards = "".join(card_html(a) for a in items if a is not featured)
             n = len(items)
             sections.append(
                 f"<h2 class='section-title'>{esc(cat)}</h2>"
@@ -1044,8 +1044,7 @@ def build_home(articles, announce_html=""):
         # Trending Projects, above the category groups: the featured article
         # first, then the newest others, at most 4 cards, photo and title
         # only. With one article live the section holds just that article.
-        trending = [featured] + [a for a in articles if a is not featured][:3]
-        trending = trending[:4]
+        trending = [a for a in articles if a is not featured][:4]
         trend_cards = "".join(trending_card_html(a) for a in trending)
         trending_html = (
             "<section class='trending'><h2 class='section-title'>Trending Projects</h2>"
@@ -1062,7 +1061,7 @@ def build_home(articles, announce_html=""):
         "Each list shows the finished look first, then plain steps and tips, "
         "so you can pick a project and save it for making at home.</p></section>"
     )
-    body = f"{hero}{intro}{trending_html}{grid}"
+    body = f"{intro}{hero}{trending_html}{grid}"
     with open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8") as f:
         f.write(page_shell(SITE_NAME + ", DIY Project Ideas", SITE_DESC, body,
                            nav_cats=nav_cats, og_image=SITE_URL + LOGO_URL,

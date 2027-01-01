@@ -384,3 +384,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{o
 .brand{margin:0 auto;text-align:center}
 .brand-name,.brand-tag{text-align:center}
 @media(max-width:640px){.brand-logo{left:14px}.brand-name{font-size:23px}}
+
+/* Detailed SEO Jan 1 nav overflow guard */
+.main-nav{max-width:100%;overflow:hidden}.nav-inner{min-width:0;box-sizing:border-box}.nav-links{min-width:0;max-width:100%}
+@media(min-width:1024px){.main-nav .nav-links{flex-wrap:wrap;justify-content:center;overflow-x:visible}.main-nav .nav-links a{padding:10px 11px}}
