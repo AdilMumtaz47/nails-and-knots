@@ -108,6 +108,14 @@ def plain_text(s):
     return re.sub(r"\s+", " ", s).strip()
 
 
+def publisher_org():
+    """Explicit publisher Organization with name, logo and url on every
+    article and page schema, so tools that do not resolve @id references
+    still read the publisher. Matches the visible site name and logo."""
+    return {"@type": "Organization", "@id": ORG_ID, "name": SITE_NAME,
+            "url": SITE_URL + "/",
+            "logo": {"@type": "ImageObject", "url": SITE_URL + LOGO_URL}}
+
 def ld_json(obj):
     return ('<script type="application/ld+json">'
             + json.dumps(obj, ensure_ascii=False) + "</script>")
@@ -127,7 +135,7 @@ def site_graph_json():
             {"@type": "WebSite", "@id": WEBSITE_ID, "name": SITE_NAME,
              "url": SITE_URL + "/", "description": SITE_DESC,
              "inLanguage": "en",
-             "publisher": {"@id": ORG_ID}},
+             "publisher": publisher_org()},
         ],
     })
 
@@ -453,6 +461,7 @@ def page_shell(title, meta_desc, body_html, extra_head="", nav_cats=None, og_ima
 {PINTEREST_VERIFY}
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(meta_desc)}">
+<meta name="publisher" content="{esc(SITE_NAME)}">
 <meta name="robots" content="{esc(robots)}">
 {canonical_tag}<meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(meta_desc)}">
@@ -699,7 +708,7 @@ def build_pages(pages, nav_cats, announce_html=""):
             "@id": page_url + "#webpage", "url": page_url,
             "name": m["title"], "description": m.get("description", ""),
             "inLanguage": "en", "isPartOf": {"@id": WEBSITE_ID},
-            "about": {"@id": ORG_ID},
+            "about": {"@id": ORG_ID}, "publisher": publisher_org(),
         })
         schema += breadcrumb_json_ld([("Home", SITE_URL + "/"), (m["title"], page_url)])
         if slug in guide_slugs:
@@ -709,7 +718,7 @@ def build_pages(pages, nav_cats, announce_html=""):
                 "description": m.get("description", ""), "url": page_url,
                 "mainEntityOfPage": {"@id": page_url + "#webpage"},
                 "inLanguage": "en",
-                "author": {"@id": ORG_ID}, "publisher": {"@id": ORG_ID},
+                "author": {"@id": ORG_ID}, "publisher": publisher_org(),
                 "isPartOf": {"@id": WEBSITE_ID},
             })
         schema += faq_json_ld(extract_page_faqs(p["body"]))
@@ -748,7 +757,7 @@ def build_article(a, all_articles, announce_html=""):
         "mainEntityOfPage": {"@id": page_url + "#webpage"},
         "datePublished": m.get("date", ""), "dateModified": m.get("date", ""),
         "inLanguage": "en", "articleSection": m.get("category", ""),
-        "author": {"@id": ORG_ID}, "publisher": {"@id": ORG_ID},
+        "author": {"@id": ORG_ID}, "publisher": publisher_org(),
         "isPartOf": {"@id": WEBSITE_ID},
     }
     if m.get("images"):
@@ -1103,7 +1112,7 @@ def build_categories(articles, announce_html=""):
             "@id": cat_url + "#webpage", "url": cat_url,
             "name": f"{cat} DIY project ideas",
             "description": f"Browse {cat} DIY ideas from {SITE_NAME}, with real photos, plain steps and tips for making projects at home and saving favourites.",
-            "inLanguage": "en", "isPartOf": {"@id": WEBSITE_ID},
+            "inLanguage": "en", "isPartOf": {"@id": WEBSITE_ID}, "publisher": publisher_org(),
             "mainEntity": {"@type": "ItemList", "numberOfItems": len(items),
                            "itemListElement": [
                                {"@type": "ListItem", "position": i + 1,
