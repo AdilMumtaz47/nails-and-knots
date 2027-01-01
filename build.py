@@ -482,7 +482,7 @@ def page_shell(title, meta_desc, body_html, extra_head="", nav_cats=None, og_ima
 <a class="nav-follow announce-follow" href="{esc(PINTEREST_PROFILE_URL)}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#fff"/><text x="12" y="16.5" text-anchor="middle" font-size="13" font-weight="bold" fill="#e60023" font-family="Georgia, serif">P</text></svg><span class="follow-text">Follow on Pinterest</span><span class="follow-short">Follow</span></a>
 </div></div>
 <header class="site-header"><div class="header-top">
-<a class="brand-logo" href="/" aria-label="Nails and Knots home"><img src="{LOGO_URL}" alt="Nails and Knots logo" width="64" height="64"></a>
+<a class="brand-logo" href="/" aria-label="Nails and Knots home"><img src="{LOGO_URL}" alt="Nails and Knots logo" width="64" height="64"><span class="sr-only">Nails and Knots home</span></a>
 <a class="brand" href="/"><span class="brand-name">{esc(SITE_NAME)}</span>
 <span class="brand-tag">DIY PROJECT IDEAS</span></a>
 </div><nav class="main-nav"><div class="nav-inner"><div class="nav-links">{nav_links}</div>
