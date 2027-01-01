@@ -465,6 +465,7 @@ def page_shell(title, meta_desc, body_html, extra_head="", nav_cats=None, og_ima
 <link rel="stylesheet" href="/styles.css?v={CSS_VERSION}">
 <link rel="icon" href="/favicon.ico">
 {site_graph_json()}
+<script type="text/javascript">(function(c,l,a,r,i,t,y){{c[a]=c[a]||function(){{(c[a].q=c[a].q||[]).push(arguments)}};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);}})(window, document, "clarity", "script", "1026jy84b55");</script>
 {extra_head}</head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
