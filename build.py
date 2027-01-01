@@ -27,6 +27,8 @@ PAGES_DIR = os.path.join(ROOT, "content", "pages")
 SITE_NAME = "Nails and Knots"
 SITE_URL = "https://www.nailsandknots.com"
 SITE_DESC = "DIY project ideas, vases, candle holders, thrift flips, coasters and wall decor, one project list at a time."
+HOME_TITLE = "Nails and Knots, Easy DIY Home Decor and Craft Ideas"
+HOME_DESC = "Explore easy DIY home decor and craft ideas for vases, lamps, wall decor, plant stands and seasonal projects you can make at home."
 SITE_EMAIL = "nailsknots@gmail.com"
 ORG_ID = SITE_URL + "/#organization"
 WEBSITE_ID = SITE_URL + "/#website"
@@ -1087,7 +1089,7 @@ def build_home(articles, announce_html=""):
     )
     body = f"{intro}{hero}{trending_html}{grid}"
     with open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8") as f:
-        f.write(page_shell(SITE_NAME + ", DIY Project Ideas", SITE_DESC, body,
+        f.write(page_shell(HOME_TITLE, HOME_DESC, body,
                            nav_cats=nav_cats, og_image=SITE_URL + LOGO_URL,
                            announce_html=announce_html, canonical=SITE_URL + "/"))
 
